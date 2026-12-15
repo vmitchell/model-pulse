@@ -12,24 +12,34 @@ Each day a GitHub Action pulls human-preference rankings (LMArena), a benchmark-
 ## Today
 
 <!-- pulse:start -->
-_Snapshot 2026-12-13 · LMArena published 2026-11-22_
+_Snapshot 2026-12-15 · LMArena published 2026-11-22_
 
 | Model | LMArena text | LMArena WebDev | Epoch ECI | Providers | Uptime 24h | Cheapest output $/M | Precision |
 |---|---|---|---|---|---|---|---|
-| Gemini 4 Argon | #2 (1528) | #19 | 165.89 | 5 | 100% | $10.00 | — |
-| Claude Opus 5.5 | #4 (1514) | #1 | 167.89 | 6 | 100% | $20.00 | — |
-| Claude Fable 5.1 | #5 (1512) | #10 | 166.37 | 3 | 100% | $50.00 | — |
-| Claude Sonnet 5.5 | #36 (1469) | #4 | 165.86 | 5 | 100% | $10.00 | — |
-| GPT-6.1 Sol | #65 (1446) | #9 | 167.96 | 6 | 99.3% | $5.00 | — |
-| GPT-6 Astra | #79 (1441) | #5 | 168.5 | 6 | 100% | $25.00 | — |
-| Muse Wonder | #7 (1504) | #30 | 161.59 | 2 | 100% | $20.00 | — |
-| Grok 4.7 | #163 (1401) | #31 | 156.46 | 6 | 99.6% | $6.00 | — |
-| Kimi K3 | #28 (1475) | #24 | 158.41 | 29 | 99.2% | $3.50 | fp4/fp8/mxfp4 |
-| Gemma 4 31B (open) | #74 (1443) | #128 | — | 21 | 99.1% | $0.10 | bf16/fp4/fp8/nvfp4 |
+| Gemini 4 Argon | #2 (1528) | #21 | 165.89 | 5 | 99.9% | $10.00 | — |
+| Claude Opus 5.5 | #4 (1514) | #2 | 167.89 | 6 | 100% | $20.00 | — |
+| Claude Fable 5.1 | #5 (1512) | #11 | 166.37 | 3 | 99.8% | $50.00 | — |
+| Claude Sonnet 5.5 | #36 (1469) | #5 | 165.86 | 5 | 100% | $10.00 | — |
+| GPT-6.1 Sol | #65 (1446) | #10 | 167.96 | 6 | 99.6% | $5.00 | — |
+| GPT-6 Astra | #79 (1441) | #6 | 168.5 | 6 | 100% | $25.00 | — |
+| Muse Wonder | #7 (1504) | #32 | 161.59 | 2 | 98.8% | $20.00 | — |
+| Grok 4.7 | #163 (1401) | #33 | 156.46 | 6 | 99.7% | $6.00 | — |
+| Kimi K3 | #28 (1475) | #26 | 158.41 | 29 | 99.8% | $3.50 | fp4/fp8/mxfp4 |
+| Gemma 4 31B (open) | #74 (1443) | #129 | — | 22 | 99.2% | $0.10 | bf16/fp4/fp8/nvfp4 |
 
 **Changes since the last snapshot**
 
-- No changes since the last snapshot.
+- Gemini 4 Argon: WebDev rank 19 → 21
+- Claude Opus 5.5: WebDev rank 1 → 2
+- Claude Fable 5.1: WebDev rank 10 → 11
+- Claude Sonnet 5.5: WebDev rank 4 → 5
+- GPT-6.1 Sol: WebDev rank 9 → 10
+- GPT-6 Astra: WebDev rank 5 → 6
+- Muse Wonder: WebDev rank 30 → 32
+- Grok 4.7: WebDev rank 31 → 33
+- Kimi K3: WebDev rank 24 → 26
+- Gemma 4 31B (open): WebDev rank 128 → 129
+- Gemma 4 31B (open): providers 21 → 22
 <!-- pulse:end -->
 
 ## How to read it
