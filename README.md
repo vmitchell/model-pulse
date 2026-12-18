@@ -12,34 +12,24 @@ Each day a GitHub Action pulls human-preference rankings (LMArena), a benchmark-
 ## Today
 
 <!-- pulse:start -->
-_Snapshot 2026-12-17 · LMArena published 2026-12-15_
+_Snapshot 2026-12-18 · LMArena published 2026-12-15_
 
 | Model | LMArena text | LMArena WebDev | Epoch ECI | Providers | Uptime 24h | Cheapest output $/M | Precision |
 |---|---|---|---|---|---|---|---|
-| Gemini 4 Argon | #3 (1531) | #22 | 166.1 | 2 | 90% | $20.00 | — |
-| Claude Opus 5.5 | #5 (1511) | #2 | 167.79 | 6 | 99.3% | $20.00 | — |
+| Gemini 4 Argon | #3 (1531) | #22 | 166.1 | 2 | 75% | $20.00 | — |
+| Claude Opus 5.5 | #5 (1511) | #2 | 167.79 | 6 | 99.7% | $20.00 | — |
 | Claude Fable 5.1 | #6 (1510) | #11 | 166.05 | 3 | 100% | $50.00 | — |
 | Claude Sonnet 5.5 | #37 (1469) | #5 | 165.74 | 5 | 100% | $10.00 | — |
-| GPT-6.1 Sol | #66 (1446) | #10 | 167.9 | 6 | 99.3% | $5.00 | — |
+| GPT-6.1 Sol | #66 (1446) | #10 | 167.9 | 6 | 99.8% | $5.00 | — |
 | GPT-6 Astra | #74 (1444) | #6 | 168.71 | 6 | 100% | $25.00 | — |
-| Muse Wonder | #9 (1505) | #33 | 161.26 | 2 | 99.8% | $20.00 | — |
-| Grok 4.7 | #167 (1399) | #34 | 156.51 | 6 | 99.9% | $6.00 | — |
-| Kimi K3 | #30 (1475) | #27 | 158.38 | 29 | 99.7% | $7.50 | fp4/fp8/mxfp4 |
-| Gemma 4 31B (open) | #76 (1443) | #132 | — | 23 | 98.7% | $0.10 | bf16/fp4/fp8/nvfp4 |
+| Muse Wonder | #9 (1505) | #33 | 161.26 | 2 | 100% | $20.00 | — |
+| Grok 4.7 | #167 (1399) | #34 | 156.51 | 6 | 99.1% | $6.00 | — |
+| Kimi K3 | #30 (1475) | #27 | 158.38 | 30 | 99.8% | $7.50 | fp4/fp8/mxfp4 |
+| Gemma 4 31B (open) | #76 (1443) | #132 | — | 23 | 99.1% | $0.10 | bf16/fp4/fp8/nvfp4 |
 
 **Changes since the last snapshot**
 
-- Gemini 4 Argon: Epoch ECI 165.78 → 166.1
-- Claude Fable 5.1: Epoch ECI 166.3 → 166.05
-- Claude Sonnet 5.5: Epoch ECI 165.82 → 165.74
-- GPT-6.1 Sol: Epoch ECI 167.89 → 167.9
-- GPT-6 Astra: Epoch ECI 168.35 → 168.71
-- Muse Wonder: Epoch ECI 161.51 → 161.26
-- Grok 4.7: Epoch ECI 156.4 → 156.51
-- Kimi K3: Epoch ECI 158.35 → 158.38
-- Kimi K3: providers 30 → 29
-- Kimi K3: cheapest output $/M 3.5 → 7.5
-- Gemma 4 31B (open): providers 22 → 23
+- Kimi K3: providers 29 → 30
 <!-- pulse:end -->
 
 ## How to read it
