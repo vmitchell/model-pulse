@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Best LMArena text rating by lab, Dec 2025 to Dec 2026</title>
-<desc id="d">Google 1538 (Gemini 4 Carbon (High)); Anthropic 1511 (Claude Opus 5.5 (High)); OpenAI 1546 (GPT-6.3 Astra (Max)); Meta 1505 (Muse Wonder (Max))</desc>
+<desc id="d">Google 1537 (Gemini 4 Carbon (High)); Anthropic 1511 (Claude Opus 5.5 (High)); OpenAI 1545 (GPT-6.3 Astra (Max)); Meta 1505 (Muse Wonder (Max))</desc>
 <text x="52" y="26" font-size="17" font-weight="600" fill="#f0efec">Who leads the frontier?</text>
 <line x1="52" y1="382" x2="68" y2="382" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/><text x="74" y="386" font-size="12" fill="#c3c2b7">Google</text>
 <line x1="126.4" y1="382" x2="142.4" y2="382" stroke="#d95926" stroke-width="2" stroke-linecap="round"/><text x="148.4" y="386" font-size="12" fill="#c3c2b7">Anthropic</text>
@@ -14,428 +14,424 @@
 <line x1="52" x2="712" y1="146.0" y2="146.0" stroke="#2c2c2a" stroke-width="1"/><text x="44" y="150.0" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">1450</text>
 <line x1="52" x2="712" y1="99.0" y2="99.0" stroke="#2c2c2a" stroke-width="1"/><text x="44" y="103.0" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">1500</text>
 <line x1="52" x2="712" y1="52.0" y2="52.0" stroke="#2c2c2a" stroke-width="1"/><text x="44" y="56.0" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">1550</text>
-<text x="82.7" y="352" font-size="11" fill="#898781" text-anchor="middle">Jan 2026</text>
-<text x="189.4" y="352" font-size="11" fill="#898781" text-anchor="middle">Mar</text>
-<text x="299.7" y="352" font-size="11" fill="#898781" text-anchor="middle">May</text>
-<text x="410.0" y="352" font-size="11" fill="#898781" text-anchor="middle">Jul</text>
-<text x="522.1" y="352" font-size="11" fill="#898781" text-anchor="middle">Sep</text>
-<text x="632.4" y="352" font-size="11" fill="#898781" text-anchor="middle">Nov</text>
-<polyline points="52.0,112.6 53.8,112.1 57.4,112.2 59.2,113.5 62.8,113.5 66.5,113.7 79.1,113.6 97.2,114.1 129.8,116.1 133.4,116.7 147.8,102.1 153.3,103.6 155.1,103.2 156.9,103.1 165.9,102.5 167.7,102.8 171.3,102.7 173.2,102.7 175.0,102.8 176.8,102.8 180.4,102.7 182.2,102.8 184.0,102.7 193.0,103.1 194.8,103.0 196.7,102.9 198.5,102.7 207.5,109.9 216.5,108.9 220.2,108.9 222.0,109.0 223.8,109.9 234.6,109.7 243.7,108.9 247.3,109.3 256.3,110.3 259.9,110.8 261.8,111.1 269.0,110.1 274.4,110.9 279.8,110.2 283.5,109.9 285.3,109.9 292.5,110.2 294.3,110.2 296.1,110.4 297.9,110.6 299.7,110.8 308.8,111.4 310.6,111.5 319.6,113.0 323.2,114.4 330.5,115.3 332.3,112.2 346.7,115.5 359.4,116.2 361.2,116.5 363.0,115.9 372.1,117.0 382.9,117.7 399.2,117.9 411.8,115.6 426.3,117.7 429.9,117.7 433.5,117.7 437.2,117.7 444.4,117.7 446.2,116.8 455.2,117.4 457.0,117.5 462.5,117.5 467.9,117.3 469.7,118.2 475.1,117.5 482.4,116.3 484.2,116.3 486.0,116.3 498.6,107.9 502.2,108.2 513.1,108.0 522.1,107.4 523.9,103.5 540.2,104.3 543.8,104.0 565.5,104.3 574.6,67.9 578.2,67.5 589.0,67.2 598.1,67.8 601.7,68.6 610.7,68.6 614.4,74.8 625.2,61.4 641.5,62.3 645.1,62.4 646.9,63.0 650.5,62.9 663.2,63.1 665.0,62.1 670.4,62.5 712.0,62.9" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="52.0" cy="112.6" r="6" fill="transparent"><title>Google · 2025-12-15 · 1486 · gemini-3-pro</title></circle>
-<circle cx="53.8" cy="112.1" r="6" fill="transparent"><title>Google · 2025-12-16 · 1486 · gemini-3-pro</title></circle>
-<circle cx="57.4" cy="112.2" r="6" fill="transparent"><title>Google · 2025-12-18 · 1486 · gemini-3-pro</title></circle>
-<circle cx="59.2" cy="113.5" r="6" fill="transparent"><title>Google · 2025-12-19 · 1485 · gemini-3-pro</title></circle>
-<circle cx="62.8" cy="113.5" r="6" fill="transparent"><title>Google · 2025-12-21 · 1485 · gemini-3-pro</title></circle>
-<circle cx="66.5" cy="113.7" r="6" fill="transparent"><title>Google · 2025-12-23 · 1484 · gemini-3-pro</title></circle>
-<circle cx="79.1" cy="113.6" r="6" fill="transparent"><title>Google · 2025-12-30 · 1484 · gemini-3-pro</title></circle>
-<circle cx="97.2" cy="114.1" r="6" fill="transparent"><title>Google · 2026-01-09 · 1484 · gemini-3-pro</title></circle>
-<circle cx="129.8" cy="116.1" r="6" fill="transparent"><title>Google · 2026-01-27 · 1482 · gemini-3-pro</title></circle>
-<circle cx="133.4" cy="116.7" r="6" fill="transparent"><title>Google · 2026-01-29 · 1481 · gemini-3-pro</title></circle>
-<circle cx="147.8" cy="102.1" r="6" fill="transparent"><title>Google · 2026-02-06 · 1497 · gemini-3.1-pro-preview</title></circle>
-<circle cx="153.3" cy="103.6" r="6" fill="transparent"><title>Google · 2026-02-09 · 1495 · gemini-3.1-pro-preview</title></circle>
-<circle cx="155.1" cy="103.2" r="6" fill="transparent"><title>Google · 2026-02-10 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="156.9" cy="103.1" r="6" fill="transparent"><title>Google · 2026-02-11 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="165.9" cy="102.5" r="6" fill="transparent"><title>Google · 2026-02-16 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="167.7" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-17 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="171.3" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-19 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="173.2" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-20 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="175.0" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-21 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="176.8" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-22 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="180.4" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-24 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="182.2" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-25 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="184.0" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-26 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="193.0" cy="103.1" r="6" fill="transparent"><title>Google · 2026-03-03 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="194.8" cy="103.0" r="6" fill="transparent"><title>Google · 2026-03-04 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="196.7" cy="102.9" r="6" fill="transparent"><title>Google · 2026-03-05 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="198.5" cy="102.7" r="6" fill="transparent"><title>Google · 2026-03-06 · 1496 · gemini-3.1-pro-preview</title></circle>
-<circle cx="207.5" cy="109.9" r="6" fill="transparent"><title>Google · 2026-03-11 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="216.5" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-16 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="220.2" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-18 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="222.0" cy="109.0" r="6" fill="transparent"><title>Google · 2026-03-19 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="223.8" cy="109.9" r="6" fill="transparent"><title>Google · 2026-03-20 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="234.6" cy="109.7" r="6" fill="transparent"><title>Google · 2026-03-26 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="243.7" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-31 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="247.3" cy="109.3" r="6" fill="transparent"><title>Google · 2026-04-02 · 1489 · gemini-3.1-pro-preview</title></circle>
-<circle cx="256.3" cy="110.3" r="6" fill="transparent"><title>Google · 2026-04-07 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="259.9" cy="110.8" r="6" fill="transparent"><title>Google · 2026-04-09 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="261.8" cy="111.1" r="6" fill="transparent"><title>Google · 2026-04-10 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="269.0" cy="110.1" r="6" fill="transparent"><title>Google · 2026-04-14 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="274.4" cy="110.9" r="6" fill="transparent"><title>Google · 2026-04-17 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="279.8" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-20 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="283.5" cy="109.9" r="6" fill="transparent"><title>Google · 2026-04-22 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="285.3" cy="109.9" r="6" fill="transparent"><title>Google · 2026-04-23 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="292.5" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-27 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="294.3" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-28 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="296.1" cy="110.4" r="6" fill="transparent"><title>Google · 2026-04-29 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="297.9" cy="110.6" r="6" fill="transparent"><title>Google · 2026-04-30 · 1488 · gemini-3.1-pro-preview</title></circle>
-<circle cx="299.7" cy="110.8" r="6" fill="transparent"><title>Google · 2026-05-01 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="308.8" cy="111.4" r="6" fill="transparent"><title>Google · 2026-05-06 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="310.6" cy="111.5" r="6" fill="transparent"><title>Google · 2026-05-07 · 1487 · gemini-3.1-pro-preview</title></circle>
-<circle cx="319.6" cy="113.0" r="6" fill="transparent"><title>Google · 2026-05-12 · 1485 · gemini-3.1-pro-preview</title></circle>
-<circle cx="323.2" cy="114.4" r="6" fill="transparent"><title>Google · 2026-05-14 · 1484 · gemini-3.1-pro-preview</title></circle>
-<circle cx="330.5" cy="115.3" r="6" fill="transparent"><title>Google · 2026-05-18 · 1483 · gemini-3.1-pro-preview</title></circle>
-<circle cx="332.3" cy="112.2" r="6" fill="transparent"><title>Google · 2026-05-19 · 1486 · gemini-3.5-flash</title></circle>
-<circle cx="346.7" cy="115.5" r="6" fill="transparent"><title>Google · 2026-05-27 · 1482 · gemini-3.5-flash</title></circle>
-<circle cx="359.4" cy="116.2" r="6" fill="transparent"><title>Google · 2026-06-03 · 1482 · gemini-3.1-pro-preview</title></circle>
-<circle cx="361.2" cy="116.5" r="6" fill="transparent"><title>Google · 2026-06-04 · 1481 · gemini-3.1-pro-preview</title></circle>
-<circle cx="363.0" cy="115.9" r="6" fill="transparent"><title>Google · 2026-06-05 · 1482 · gemini-3.1-pro-preview</title></circle>
-<circle cx="372.1" cy="117.0" r="6" fill="transparent"><title>Google · 2026-06-10 · 1481 · gemini-3.1-pro-preview</title></circle>
-<circle cx="382.9" cy="117.7" r="6" fill="transparent"><title>Google · 2026-06-16 · 1480 · gemini-3.1-pro-preview</title></circle>
-<circle cx="399.2" cy="117.9" r="6" fill="transparent"><title>Google · 2026-06-25 · 1480 · gemini-3.5-flash</title></circle>
-<circle cx="411.8" cy="115.6" r="6" fill="transparent"><title>Google · 2026-07-02 · 1482 · gemini-3.5-flash</title></circle>
-<circle cx="426.3" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-10 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="429.9" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-12 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="433.5" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-14 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="437.2" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-16 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="444.4" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-20 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="446.2" cy="116.8" r="6" fill="transparent"><title>Google · 2026-07-21 · 1481 · gemini-3.6-flash</title></circle>
-<circle cx="455.2" cy="117.4" r="6" fill="transparent"><title>Google · 2026-07-26 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="457.0" cy="117.5" r="6" fill="transparent"><title>Google · 2026-07-27 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="462.5" cy="117.5" r="6" fill="transparent"><title>Google · 2026-07-30 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="467.9" cy="117.3" r="6" fill="transparent"><title>Google · 2026-08-02 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="469.7" cy="118.2" r="6" fill="transparent"><title>Google · 2026-08-03 · 1480 · gemini-3-pro</title></circle>
-<circle cx="475.1" cy="117.5" r="6" fill="transparent"><title>Google · 2026-08-06 · 1480 · gemini-3.5-flash-high</title></circle>
-<circle cx="482.4" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-10 · 1482 · gemini-3.5-flash-high</title></circle>
-<circle cx="484.2" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-11 · 1482 · gemini-3.5-flash-high</title></circle>
-<circle cx="486.0" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-12 · 1482 · gemini-3.5-flash-high</title></circle>
-<circle cx="498.6" cy="107.9" r="6" fill="transparent"><title>Google · 2026-08-19 · 1491 · gemini-3.7-flash-high</title></circle>
-<circle cx="502.2" cy="108.2" r="6" fill="transparent"><title>Google · 2026-08-21 · 1490 · gemini-3.7-flash-high</title></circle>
-<circle cx="513.1" cy="108.0" r="6" fill="transparent"><title>Google · 2026-08-27 · 1490 · gemini-3.7-flash-high</title></circle>
-<circle cx="522.1" cy="107.4" r="6" fill="transparent"><title>Google · 2026-09-01 · 1491 · gemini-3.7-flash-high</title></circle>
-<circle cx="523.9" cy="103.5" r="6" fill="transparent"><title>Google · 2026-09-02 · 1495 · gemini-3.8-flash-high</title></circle>
-<circle cx="540.2" cy="104.3" r="6" fill="transparent"><title>Google · 2026-09-11 · 1494 · gemini-3.8-flash-high</title></circle>
-<circle cx="543.8" cy="104.0" r="6" fill="transparent"><title>Google · 2026-09-13 · 1495 · gemini-3.8-flash-high</title></circle>
-<circle cx="565.5" cy="104.3" r="6" fill="transparent"><title>Google · 2026-09-25 · 1494 · gemini-3.8-flash-high</title></circle>
-<circle cx="574.6" cy="67.9" r="6" fill="transparent"><title>Google · 2026-09-30 · 1533 · gemini-4-argon-high</title></circle>
-<circle cx="578.2" cy="67.5" r="6" fill="transparent"><title>Google · 2026-10-02 · 1533 · gemini-4-argon-high</title></circle>
-<circle cx="589.0" cy="67.2" r="6" fill="transparent"><title>Google · 2026-10-08 · 1534 · gemini-4-argon-high</title></circle>
-<circle cx="598.1" cy="67.8" r="6" fill="transparent"><title>Google · 2026-10-13 · 1533 · gemini-4-argon-high</title></circle>
-<circle cx="601.7" cy="68.6" r="6" fill="transparent"><title>Google · 2026-10-15 · 1532 · Gemini 4 Argon (High)</title></circle>
-<circle cx="610.7" cy="68.6" r="6" fill="transparent"><title>Google · 2026-10-20 · 1532 · Gemini 4 Argon (High)</title></circle>
-<circle cx="614.4" cy="74.8" r="6" fill="transparent"><title>Google · 2026-10-22 · 1526 · Gemini 4 Argon (High)</title></circle>
-<circle cx="625.2" cy="61.4" r="6" fill="transparent"><title>Google · 2026-10-28 · 1540 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="641.5" cy="62.3" r="6" fill="transparent"><title>Google · 2026-11-06 · 1539 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="645.1" cy="62.4" r="6" fill="transparent"><title>Google · 2026-11-08 · 1539 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="646.9" cy="63.0" r="6" fill="transparent"><title>Google · 2026-11-09 · 1538 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="650.5" cy="62.9" r="6" fill="transparent"><title>Google · 2026-11-11 · 1538 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="663.2" cy="63.1" r="6" fill="transparent"><title>Google · 2026-11-18 · 1538 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="665.0" cy="62.1" r="6" fill="transparent"><title>Google · 2026-11-19 · 1539 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="670.4" cy="62.5" r="6" fill="transparent"><title>Google · 2026-11-22 · 1539 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="712.0" cy="62.9" r="6" fill="transparent"><title>Google · 2026-12-15 · 1538 · Gemini 4 Carbon (High)</title></circle>
-<circle cx="712.0" cy="62.9" r="4" fill="#3987e5" stroke="#0d1117" stroke-width="2"/>
-<polyline points="52.0,151.7 53.8,152.6 57.4,152.1 59.2,151.7 62.8,151.6 66.5,150.1 79.1,150.6 97.2,152.9 129.8,151.0 133.4,151.8 147.8,97.7 153.3,96.6 155.1,96.1 156.9,95.6 165.9,95.1 167.7,96.1 171.3,96.2 173.2,96.3 175.0,96.1 176.8,96.1 180.4,96.9 182.2,96.9 184.0,97.5 193.0,95.4 194.8,96.3 196.7,96.4 198.5,96.8 207.5,97.3 216.5,99.9 220.2,100.1 222.0,100.0 223.8,99.8 234.6,98.3 243.7,98.5 247.3,98.8 256.3,99.6 259.9,98.8 261.8,98.4 269.0,99.7 274.4,99.3 279.8,99.8 283.5,99.1 285.3,98.8 292.5,99.5 294.3,99.5 296.1,98.8 297.9,98.5 299.7,98.8 308.8,98.9 310.6,98.5 319.6,99.1 323.2,99.3 330.5,99.1 332.3,99.0 346.7,99.6 359.4,98.6 361.2,98.7 363.0,98.5 372.1,98.4 382.9,98.4 399.2,98.8 411.8,98.2 426.3,97.9 429.9,98.0 433.5,97.9 437.2,97.6 444.4,97.3 446.2,96.6 455.2,93.4 457.0,88.1 462.5,88.1 467.9,92.2 469.7,92.2 475.1,93.7 482.4,91.7 484.2,92.4 486.0,91.7 498.6,94.2 502.2,95.0 513.1,94.5 522.1,94.3 523.9,86.1 540.2,89.2 543.8,91.9 565.5,82.3 574.6,87.8 578.2,88.0 589.0,85.1 598.1,84.4 601.7,84.2 610.7,83.8 614.4,83.8 625.2,84.1 641.5,86.3 645.1,87.0 646.9,86.8 650.5,86.2 663.2,85.8 665.0,86.9 670.4,85.7 712.0,88.4" fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="52.0" cy="151.7" r="6" fill="transparent"><title>Anthropic · 2025-12-15 · 1444 · claude-opus-4-5-20251101-thinking-32k</title></circle>
-<circle cx="53.8" cy="152.6" r="6" fill="transparent"><title>Anthropic · 2025-12-16 · 1443 · claude-opus-4-5-20251101-thinking-32k</title></circle>
-<circle cx="57.4" cy="152.1" r="6" fill="transparent"><title>Anthropic · 2025-12-18 · 1443 · claude-opus-4-5-20251101</title></circle>
-<circle cx="59.2" cy="151.7" r="6" fill="transparent"><title>Anthropic · 2025-12-19 · 1444 · claude-opus-4-5-20251101</title></circle>
-<circle cx="62.8" cy="151.6" r="6" fill="transparent"><title>Anthropic · 2025-12-21 · 1444 · claude-opus-4-5-20251101</title></circle>
-<circle cx="66.5" cy="150.1" r="6" fill="transparent"><title>Anthropic · 2025-12-23 · 1446 · claude-opus-4-5-20251101</title></circle>
-<circle cx="79.1" cy="150.6" r="6" fill="transparent"><title>Anthropic · 2025-12-30 · 1445 · claude-opus-4-5-20251101</title></circle>
-<circle cx="97.2" cy="152.9" r="6" fill="transparent"><title>Anthropic · 2026-01-09 · 1443 · claude-opus-4-5-20251101</title></circle>
-<circle cx="129.8" cy="151.0" r="6" fill="transparent"><title>Anthropic · 2026-01-27 · 1445 · claude-opus-4-5-20251101</title></circle>
-<circle cx="133.4" cy="151.8" r="6" fill="transparent"><title>Anthropic · 2026-01-29 · 1444 · claude-opus-4-5-20251101</title></circle>
-<circle cx="147.8" cy="97.7" r="6" fill="transparent"><title>Anthropic · 2026-02-06 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="153.3" cy="96.6" r="6" fill="transparent"><title>Anthropic · 2026-02-09 · 1503 · claude-opus-4-6-thinking</title></circle>
-<circle cx="155.1" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-10 · 1503 · claude-opus-4-6-thinking</title></circle>
-<circle cx="156.9" cy="95.6" r="6" fill="transparent"><title>Anthropic · 2026-02-11 · 1504 · claude-opus-4-6-thinking</title></circle>
-<circle cx="165.9" cy="95.1" r="6" fill="transparent"><title>Anthropic · 2026-02-16 · 1504 · claude-opus-4-6-thinking</title></circle>
-<circle cx="167.7" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-17 · 1503 · claude-opus-4-6-thinking</title></circle>
-<circle cx="171.3" cy="96.2" r="6" fill="transparent"><title>Anthropic · 2026-02-19 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="173.2" cy="96.3" r="6" fill="transparent"><title>Anthropic · 2026-02-20 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="175.0" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-21 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="176.8" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-22 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="180.4" cy="96.9" r="6" fill="transparent"><title>Anthropic · 2026-02-24 · 1502 · claude-opus-4-6</title></circle>
-<circle cx="182.2" cy="96.9" r="6" fill="transparent"><title>Anthropic · 2026-02-25 · 1502 · claude-opus-4-6</title></circle>
-<circle cx="184.0" cy="97.5" r="6" fill="transparent"><title>Anthropic · 2026-02-26 · 1502 · claude-opus-4-6</title></circle>
-<circle cx="193.0" cy="95.4" r="6" fill="transparent"><title>Anthropic · 2026-03-03 · 1504 · claude-opus-4-6</title></circle>
-<circle cx="194.8" cy="96.3" r="6" fill="transparent"><title>Anthropic · 2026-03-04 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="196.7" cy="96.4" r="6" fill="transparent"><title>Anthropic · 2026-03-05 · 1503 · claude-opus-4-6</title></circle>
-<circle cx="198.5" cy="96.8" r="6" fill="transparent"><title>Anthropic · 2026-03-06 · 1502 · claude-opus-4-6</title></circle>
-<circle cx="207.5" cy="97.3" r="6" fill="transparent"><title>Anthropic · 2026-03-11 · 1502 · claude-opus-4-6</title></circle>
-<circle cx="216.5" cy="99.9" r="6" fill="transparent"><title>Anthropic · 2026-03-16 · 1499 · claude-opus-4-6</title></circle>
-<circle cx="220.2" cy="100.1" r="6" fill="transparent"><title>Anthropic · 2026-03-18 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="222.0" cy="100.0" r="6" fill="transparent"><title>Anthropic · 2026-03-19 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="223.8" cy="99.8" r="6" fill="transparent"><title>Anthropic · 2026-03-20 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="234.6" cy="98.3" r="6" fill="transparent"><title>Anthropic · 2026-03-26 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="243.7" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-03-31 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="247.3" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-02 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="256.3" cy="99.6" r="6" fill="transparent"><title>Anthropic · 2026-04-07 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="259.9" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-09 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="261.8" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-04-10 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="269.0" cy="99.7" r="6" fill="transparent"><title>Anthropic · 2026-04-14 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="274.4" cy="99.3" r="6" fill="transparent"><title>Anthropic · 2026-04-17 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="279.8" cy="99.8" r="6" fill="transparent"><title>Anthropic · 2026-04-20 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="283.5" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-04-22 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="285.3" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-23 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="292.5" cy="99.5" r="6" fill="transparent"><title>Anthropic · 2026-04-27 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="294.3" cy="99.5" r="6" fill="transparent"><title>Anthropic · 2026-04-28 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="296.1" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-29 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="297.9" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-04-30 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="299.7" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-05-01 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="308.8" cy="98.9" r="6" fill="transparent"><title>Anthropic · 2026-05-06 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="310.6" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-05-07 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="319.6" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-05-12 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="323.2" cy="99.3" r="6" fill="transparent"><title>Anthropic · 2026-05-14 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="330.5" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-05-18 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="332.3" cy="99.0" r="6" fill="transparent"><title>Anthropic · 2026-05-19 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="346.7" cy="99.6" r="6" fill="transparent"><title>Anthropic · 2026-05-27 · 1499 · claude-opus-4-6-thinking</title></circle>
-<circle cx="359.4" cy="98.6" r="6" fill="transparent"><title>Anthropic · 2026-06-03 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="361.2" cy="98.7" r="6" fill="transparent"><title>Anthropic · 2026-06-04 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="363.0" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-06-05 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="372.1" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-06-10 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="382.9" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-06-16 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="399.2" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-06-25 · 1500 · claude-opus-4-6-thinking</title></circle>
-<circle cx="411.8" cy="98.2" r="6" fill="transparent"><title>Anthropic · 2026-07-02 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="426.3" cy="97.9" r="6" fill="transparent"><title>Anthropic · 2026-07-10 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="429.9" cy="98.0" r="6" fill="transparent"><title>Anthropic · 2026-07-12 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="433.5" cy="97.9" r="6" fill="transparent"><title>Anthropic · 2026-07-14 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="437.2" cy="97.6" r="6" fill="transparent"><title>Anthropic · 2026-07-16 · 1501 · claude-opus-4-6-thinking</title></circle>
-<circle cx="444.4" cy="97.3" r="6" fill="transparent"><title>Anthropic · 2026-07-20 · 1502 · claude-opus-4-6-thinking</title></circle>
-<circle cx="446.2" cy="96.6" r="6" fill="transparent"><title>Anthropic · 2026-07-21 · 1503 · claude-opus-4-6-thinking</title></circle>
-<circle cx="455.2" cy="93.4" r="6" fill="transparent"><title>Anthropic · 2026-07-26 · 1506 · claude-opus-5-high</title></circle>
-<circle cx="457.0" cy="88.1" r="6" fill="transparent"><title>Anthropic · 2026-07-27 · 1512 · claude-opus-5-max</title></circle>
-<circle cx="462.5" cy="88.1" r="6" fill="transparent"><title>Anthropic · 2026-07-30 · 1512 · claude-opus-5-max</title></circle>
-<circle cx="467.9" cy="92.2" r="6" fill="transparent"><title>Anthropic · 2026-08-02 · 1507 · claude-opus-5-max</title></circle>
-<circle cx="469.7" cy="92.2" r="6" fill="transparent"><title>Anthropic · 2026-08-03 · 1507 · claude-opus-5-max</title></circle>
-<circle cx="475.1" cy="93.7" r="6" fill="transparent"><title>Anthropic · 2026-08-06 · 1506 · claude-opus-5-max</title></circle>
-<circle cx="482.4" cy="91.7" r="6" fill="transparent"><title>Anthropic · 2026-08-10 · 1508 · claude-opus-5-max</title></circle>
-<circle cx="484.2" cy="92.4" r="6" fill="transparent"><title>Anthropic · 2026-08-11 · 1507 · claude-opus-5-max</title></circle>
-<circle cx="486.0" cy="91.7" r="6" fill="transparent"><title>Anthropic · 2026-08-12 · 1508 · claude-opus-5-max</title></circle>
-<circle cx="498.6" cy="94.2" r="6" fill="transparent"><title>Anthropic · 2026-08-19 · 1505 · claude-opus-5-high</title></circle>
-<circle cx="502.2" cy="95.0" r="6" fill="transparent"><title>Anthropic · 2026-08-21 · 1504 · claude-opus-5-high</title></circle>
-<circle cx="513.1" cy="94.5" r="6" fill="transparent"><title>Anthropic · 2026-08-27 · 1505 · claude-opus-5-max</title></circle>
-<circle cx="522.1" cy="94.3" r="6" fill="transparent"><title>Anthropic · 2026-09-01 · 1505 · claude-opus-5-max</title></circle>
-<circle cx="523.9" cy="86.1" r="6" fill="transparent"><title>Anthropic · 2026-09-02 · 1514 · claude-fable-5.1-max</title></circle>
-<circle cx="540.2" cy="89.2" r="6" fill="transparent"><title>Anthropic · 2026-09-11 · 1510 · claude-fable-5.1-max</title></circle>
-<circle cx="543.8" cy="91.9" r="6" fill="transparent"><title>Anthropic · 2026-09-13 · 1508 · claude-fable-5.1-max</title></circle>
-<circle cx="565.5" cy="82.3" r="6" fill="transparent"><title>Anthropic · 2026-09-25 · 1518 · claude-opus-5.5-high</title></circle>
-<circle cx="574.6" cy="87.8" r="6" fill="transparent"><title>Anthropic · 2026-09-30 · 1512 · claude-opus-5.5-high</title></circle>
-<circle cx="578.2" cy="88.0" r="6" fill="transparent"><title>Anthropic · 2026-10-02 · 1512 · claude-opus-5.5-high</title></circle>
-<circle cx="589.0" cy="85.1" r="6" fill="transparent"><title>Anthropic · 2026-10-08 · 1515 · claude-opus-5.5-high</title></circle>
-<circle cx="598.1" cy="84.4" r="6" fill="transparent"><title>Anthropic · 2026-10-13 · 1516 · claude-opus-5.5-high</title></circle>
-<circle cx="601.7" cy="84.2" r="6" fill="transparent"><title>Anthropic · 2026-10-15 · 1516 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="610.7" cy="83.8" r="6" fill="transparent"><title>Anthropic · 2026-10-20 · 1516 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="614.4" cy="83.8" r="6" fill="transparent"><title>Anthropic · 2026-10-22 · 1516 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="625.2" cy="84.1" r="6" fill="transparent"><title>Anthropic · 2026-10-28 · 1516 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="641.5" cy="86.3" r="6" fill="transparent"><title>Anthropic · 2026-11-06 · 1513 · Claude Fable 5.1 (Max)</title></circle>
-<circle cx="645.1" cy="87.0" r="6" fill="transparent"><title>Anthropic · 2026-11-08 · 1513 · Claude Fable 5.1 (Max)</title></circle>
-<circle cx="646.9" cy="86.8" r="6" fill="transparent"><title>Anthropic · 2026-11-09 · 1513 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="650.5" cy="86.2" r="6" fill="transparent"><title>Anthropic · 2026-11-11 · 1514 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="663.2" cy="85.8" r="6" fill="transparent"><title>Anthropic · 2026-11-18 · 1514 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="665.0" cy="86.9" r="6" fill="transparent"><title>Anthropic · 2026-11-19 · 1513 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="670.4" cy="85.7" r="6" fill="transparent"><title>Anthropic · 2026-11-22 · 1514 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="712.0" cy="88.4" r="6" fill="transparent"><title>Anthropic · 2026-12-15 · 1511 · Claude Opus 5.5 (High)</title></circle>
-<circle cx="712.0" cy="88.4" r="4" fill="#d95926" stroke="#0d1117" stroke-width="2"/>
-<polyline points="52.0,151.2 53.8,150.8 57.4,150.1 59.2,151.2 62.8,151.8 66.5,153.0 79.1,150.3 97.2,151.2 129.8,151.2 133.4,150.6 147.8,151.4 153.3,150.9 155.1,151.3 156.9,152.0 165.9,133.8 167.7,131.5 171.3,148.7 173.2,148.6 175.0,151.9 176.8,151.9 180.4,151.6 182.2,151.5 184.0,151.1 193.0,152.9 194.8,152.1 196.7,151.3 198.5,153.6 207.5,147.8 216.5,122.1 220.2,121.8 222.0,121.9 223.8,122.5 234.6,123.4 243.7,123.9 247.3,122.3 256.3,123.6 259.9,123.3 261.8,123.2 269.0,125.5 274.4,125.3 279.8,124.6 283.5,124.6 285.3,125.3 292.5,123.7 294.3,123.7 296.1,124.2 297.9,124.1 299.7,124.6 308.8,127.4 310.6,128.0 319.6,126.9 323.2,126.7 330.5,126.0 332.3,125.9 346.7,125.0 359.4,126.2 361.2,126.4 363.0,126.4 372.1,126.3 382.9,127.3 399.2,127.6 411.8,127.5 426.3,128.5 429.9,127.8 433.5,127.3 437.2,127.4 444.4,127.2 446.2,127.3 455.2,127.1 457.0,127.3 462.5,127.3 467.9,126.7 469.7,126.7 475.1,127.0 482.4,127.1 484.2,127.0 486.0,126.6 498.6,126.8 502.2,126.4 513.1,125.9 522.1,125.7 523.9,126.0 540.2,126.4 543.8,126.3 565.5,126.1 574.6,126.1 578.2,126.0 589.0,125.8 598.1,125.9 601.7,125.9 610.7,125.9 614.4,125.8 625.2,125.7 641.5,125.9 645.1,126.2 646.9,126.1 650.5,126.1 663.2,126.2 665.0,126.4 670.4,126.3 712.0,55.8" fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="52.0" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2025-12-15 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="53.8" cy="150.8" r="6" fill="transparent"><title>OpenAI · 2025-12-16 · 1445 · gpt-5.1-high</title></circle>
-<circle cx="57.4" cy="150.1" r="6" fill="transparent"><title>OpenAI · 2025-12-18 · 1446 · gpt-5.1-high</title></circle>
-<circle cx="59.2" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2025-12-19 · 1445 · gpt-5.1-high</title></circle>
-<circle cx="62.8" cy="151.8" r="6" fill="transparent"><title>OpenAI · 2025-12-21 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="66.5" cy="153.0" r="6" fill="transparent"><title>OpenAI · 2025-12-23 · 1443 · gpt-5.1-high</title></circle>
-<circle cx="79.1" cy="150.3" r="6" fill="transparent"><title>OpenAI · 2025-12-30 · 1445 · gpt-5.1-high</title></circle>
-<circle cx="97.2" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2026-01-09 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="129.8" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2026-01-27 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="133.4" cy="150.6" r="6" fill="transparent"><title>OpenAI · 2026-01-29 · 1445 · gpt-5.1-high</title></circle>
-<circle cx="147.8" cy="151.4" r="6" fill="transparent"><title>OpenAI · 2026-02-06 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="153.3" cy="150.9" r="6" fill="transparent"><title>OpenAI · 2026-02-09 · 1445 · gpt-5.1-high</title></circle>
-<circle cx="155.1" cy="151.3" r="6" fill="transparent"><title>OpenAI · 2026-02-10 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="156.9" cy="152.0" r="6" fill="transparent"><title>OpenAI · 2026-02-11 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="165.9" cy="133.8" r="6" fill="transparent"><title>OpenAI · 2026-02-16 · 1463 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="167.7" cy="131.5" r="6" fill="transparent"><title>OpenAI · 2026-02-17 · 1465 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="171.3" cy="148.7" r="6" fill="transparent"><title>OpenAI · 2026-02-19 · 1447 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="173.2" cy="148.6" r="6" fill="transparent"><title>OpenAI · 2026-02-20 · 1447 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="175.0" cy="151.9" r="6" fill="transparent"><title>OpenAI · 2026-02-21 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="176.8" cy="151.9" r="6" fill="transparent"><title>OpenAI · 2026-02-22 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="180.4" cy="151.6" r="6" fill="transparent"><title>OpenAI · 2026-02-24 · 1444 · gpt-5.1-high</title></circle>
-<circle cx="182.2" cy="151.5" r="6" fill="transparent"><title>OpenAI · 2026-02-25 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="184.0" cy="151.1" r="6" fill="transparent"><title>OpenAI · 2026-02-26 · 1445 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="193.0" cy="152.9" r="6" fill="transparent"><title>OpenAI · 2026-03-03 · 1443 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="194.8" cy="152.1" r="6" fill="transparent"><title>OpenAI · 2026-03-04 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="196.7" cy="151.3" r="6" fill="transparent"><title>OpenAI · 2026-03-05 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="198.5" cy="153.6" r="6" fill="transparent"><title>OpenAI · 2026-03-06 · 1442 · gpt-5.2-chat-latest-20260210</title></circle>
-<circle cx="207.5" cy="147.8" r="6" fill="transparent"><title>OpenAI · 2026-03-11 · 1448 · gpt-5.4</title></circle>
-<circle cx="216.5" cy="122.1" r="6" fill="transparent"><title>OpenAI · 2026-03-16 · 1475 · gpt-5.4-high</title></circle>
-<circle cx="220.2" cy="121.8" r="6" fill="transparent"><title>OpenAI · 2026-03-18 · 1476 · gpt-5.4-high</title></circle>
-<circle cx="222.0" cy="121.9" r="6" fill="transparent"><title>OpenAI · 2026-03-19 · 1476 · gpt-5.4-high</title></circle>
-<circle cx="223.8" cy="122.5" r="6" fill="transparent"><title>OpenAI · 2026-03-20 · 1475 · gpt-5.4-high</title></circle>
-<circle cx="234.6" cy="123.4" r="6" fill="transparent"><title>OpenAI · 2026-03-26 · 1474 · gpt-5.4-high</title></circle>
-<circle cx="243.7" cy="123.9" r="6" fill="transparent"><title>OpenAI · 2026-03-31 · 1473 · gpt-5.4-high</title></circle>
-<circle cx="247.3" cy="122.3" r="6" fill="transparent"><title>OpenAI · 2026-04-02 · 1475 · gpt-5.4-high</title></circle>
-<circle cx="256.3" cy="123.6" r="6" fill="transparent"><title>OpenAI · 2026-04-07 · 1474 · gpt-5.4-high</title></circle>
-<circle cx="259.9" cy="123.3" r="6" fill="transparent"><title>OpenAI · 2026-04-09 · 1474 · gpt-5.4-high</title></circle>
-<circle cx="261.8" cy="123.2" r="6" fill="transparent"><title>OpenAI · 2026-04-10 · 1474 · gpt-5.4-high</title></circle>
-<circle cx="269.0" cy="125.5" r="6" fill="transparent"><title>OpenAI · 2026-04-14 · 1472 · gpt-5.4-high</title></circle>
-<circle cx="274.4" cy="125.3" r="6" fill="transparent"><title>OpenAI · 2026-04-17 · 1472 · gpt-5.4-high</title></circle>
-<circle cx="279.8" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-04-20 · 1473 · gpt-5.4-high</title></circle>
-<circle cx="283.5" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-04-22 · 1473 · gpt-5.4-high</title></circle>
-<circle cx="285.3" cy="125.3" r="6" fill="transparent"><title>OpenAI · 2026-04-23 · 1472 · gpt-5.4-high</title></circle>
-<circle cx="292.5" cy="123.7" r="6" fill="transparent"><title>OpenAI · 2026-04-27 · 1474 · gpt-5.5-high</title></circle>
-<circle cx="294.3" cy="123.7" r="6" fill="transparent"><title>OpenAI · 2026-04-28 · 1474 · gpt-5.5-high</title></circle>
-<circle cx="296.1" cy="124.2" r="6" fill="transparent"><title>OpenAI · 2026-04-29 · 1473 · gpt-5.5-high</title></circle>
-<circle cx="297.9" cy="124.1" r="6" fill="transparent"><title>OpenAI · 2026-04-30 · 1473 · gpt-5.5-high</title></circle>
-<circle cx="299.7" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-05-01 · 1473 · gpt-5.5-high</title></circle>
-<circle cx="308.8" cy="127.4" r="6" fill="transparent"><title>OpenAI · 2026-05-06 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="310.6" cy="128.0" r="6" fill="transparent"><title>OpenAI · 2026-05-07 · 1469 · gpt-5.4-high</title></circle>
-<circle cx="319.6" cy="126.9" r="6" fill="transparent"><title>OpenAI · 2026-05-12 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="323.2" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-05-14 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="330.5" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-05-18 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="332.3" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-05-19 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="346.7" cy="125.0" r="6" fill="transparent"><title>OpenAI · 2026-05-27 · 1472 · gpt-5.4-high</title></circle>
-<circle cx="359.4" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-06-03 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="361.2" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-06-04 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="363.0" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-06-05 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="372.1" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-06-10 · 1471 · gpt-5.4-high</title></circle>
-<circle cx="382.9" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-06-16 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="399.2" cy="127.6" r="6" fill="transparent"><title>OpenAI · 2026-06-25 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="411.8" cy="127.5" r="6" fill="transparent"><title>OpenAI · 2026-07-02 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="426.3" cy="128.5" r="6" fill="transparent"><title>OpenAI · 2026-07-10 · 1469 · gpt-5.5-high</title></circle>
-<circle cx="429.9" cy="127.8" r="6" fill="transparent"><title>OpenAI · 2026-07-12 · 1469 · gpt-5.5-high</title></circle>
-<circle cx="433.5" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-14 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="437.2" cy="127.4" r="6" fill="transparent"><title>OpenAI · 2026-07-16 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="444.4" cy="127.2" r="6" fill="transparent"><title>OpenAI · 2026-07-20 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="446.2" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-21 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="455.2" cy="127.1" r="6" fill="transparent"><title>OpenAI · 2026-07-26 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="457.0" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-27 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="462.5" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-30 · 1470 · gpt-5.4-high</title></circle>
-<circle cx="467.9" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-08-02 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="469.7" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-08-03 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="475.1" cy="127.0" r="6" fill="transparent"><title>OpenAI · 2026-08-06 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="482.4" cy="127.1" r="6" fill="transparent"><title>OpenAI · 2026-08-10 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="484.2" cy="127.0" r="6" fill="transparent"><title>OpenAI · 2026-08-11 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="486.0" cy="126.6" r="6" fill="transparent"><title>OpenAI · 2026-08-12 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="498.6" cy="126.8" r="6" fill="transparent"><title>OpenAI · 2026-08-19 · 1470 · gpt-5.5-high</title></circle>
-<circle cx="502.2" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-08-21 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="513.1" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-08-27 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="522.1" cy="125.7" r="6" fill="transparent"><title>OpenAI · 2026-09-01 · 1472 · gpt-5.5-high</title></circle>
-<circle cx="523.9" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-09-02 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="540.2" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-09-11 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="543.8" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-09-13 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="565.5" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-09-25 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="574.6" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-09-30 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="578.2" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-10-02 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="589.0" cy="125.8" r="6" fill="transparent"><title>OpenAI · 2026-10-08 · 1472 · gpt-5.5-high</title></circle>
-<circle cx="598.1" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-13 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="601.7" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-15 · 1471 · gpt-5.5-high</title></circle>
-<circle cx="610.7" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-20 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="614.4" cy="125.8" r="6" fill="transparent"><title>OpenAI · 2026-10-22 · 1472 · GPT-5.5 (High)</title></circle>
-<circle cx="625.2" cy="125.7" r="6" fill="transparent"><title>OpenAI · 2026-10-28 · 1472 · GPT-5.5 (High)</title></circle>
-<circle cx="641.5" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-11-06 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="645.1" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-11-08 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="646.9" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-11-09 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="650.5" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-11-11 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="663.2" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-11-18 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="665.0" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-11-19 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="670.4" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-11-22 · 1471 · GPT-5.5 (High)</title></circle>
-<circle cx="712.0" cy="55.8" r="6" fill="transparent"><title>OpenAI · 2026-12-15 · 1546 · GPT-6.3 Astra (Max)</title></circle>
-<circle cx="712.0" cy="55.8" r="4" fill="#199e70" stroke="#0d1117" stroke-width="2"/>
-<polyline points="52.0,298.1 53.8,298.0 57.4,298.0 59.2,298.1 62.8,298.1 66.5,297.9 79.1,298.0 97.2,297.9 129.8,298.0 133.4,298.0 147.8,298.0 153.3,298.0 155.1,298.0 156.9,297.9 165.9,298.0 167.7,298.0 171.3,298.0 173.2,298.0 175.0,298.0 176.8,298.0 180.4,298.0 182.2,298.0 184.0,298.0 193.0,298.0 194.8,298.0 196.7,298.0 198.5,298.0 207.5,298.0 216.5,297.5 220.2,298.7 222.0,298.7 223.8,298.7 234.6,298.8 243.7,298.7 247.3,298.7 256.3,298.8 259.9,124.6 261.8,119.1 269.0,116.7 274.4,116.5 279.8,119.3 283.5,122.0 285.3,120.3 292.5,122.7 294.3,122.7 296.1,122.4 297.9,121.6 299.7,120.9 308.8,121.9 310.6,121.6 319.6,121.2 323.2,121.9 330.5,122.5 332.3,122.5 346.7,123.4 359.4,123.5 361.2,123.5 363.0,123.9 372.1,125.2 382.9,125.3 399.2,124.9 411.8,124.8 426.3,119.8 429.9,118.3 433.5,119.0 437.2,116.8 444.4,115.0 446.2,115.2 455.2,117.4 457.0,118.7 462.5,118.7 467.9,120.1 469.7,120.1 475.1,110.5 482.4,110.1 484.2,110.2 486.0,110.0 498.6,110.7 502.2,110.9 513.1,110.2 522.1,109.8 523.9,109.5 540.2,109.1 543.8,108.6 565.5,108.4 574.6,108.2 578.2,108.5 589.0,108.8 598.1,95.4 601.7,98.1 610.7,97.4 614.4,98.5 625.2,99.8 641.5,94.2 645.1,95.0 646.9,96.1 650.5,96.2 663.2,96.6 665.0,95.9 670.4,95.6 712.0,94.7" fill="none" stroke="#c98500" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="52.0" cy="298.1" r="6" fill="transparent"><title>Meta · 2025-12-15 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="53.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2025-12-16 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="57.4" cy="298.0" r="6" fill="transparent"><title>Meta · 2025-12-18 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="59.2" cy="298.1" r="6" fill="transparent"><title>Meta · 2025-12-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="62.8" cy="298.1" r="6" fill="transparent"><title>Meta · 2025-12-21 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="66.5" cy="297.9" r="6" fill="transparent"><title>Meta · 2025-12-23 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="79.1" cy="298.0" r="6" fill="transparent"><title>Meta · 2025-12-30 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="97.2" cy="297.9" r="6" fill="transparent"><title>Meta · 2026-01-09 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="129.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-01-27 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="133.4" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-01-29 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="147.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-06 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="153.3" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-09 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="155.1" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-10 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="156.9" cy="297.9" r="6" fill="transparent"><title>Meta · 2026-02-11 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="165.9" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-16 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="167.7" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-17 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="171.3" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="173.2" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-20 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="175.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-21 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="176.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-22 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="180.4" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-24 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="182.2" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-25 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="184.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-26 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="193.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-03 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="194.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-04 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="196.7" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-05 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="198.5" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-06 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="207.5" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-11 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="216.5" cy="297.5" r="6" fill="transparent"><title>Meta · 2026-03-16 · 1289 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="220.2" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-18 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="222.0" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="223.8" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-20 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="234.6" cy="298.8" r="6" fill="transparent"><title>Meta · 2026-03-26 · 1287 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="243.7" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-31 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="247.3" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-04-02 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="256.3" cy="298.8" r="6" fill="transparent"><title>Meta · 2026-04-07 · 1287 · llama-4-maverick-17b-128e-instruct</title></circle>
-<circle cx="259.9" cy="124.6" r="6" fill="transparent"><title>Meta · 2026-04-09 · 1473 · muse-spark</title></circle>
-<circle cx="261.8" cy="119.1" r="6" fill="transparent"><title>Meta · 2026-04-10 · 1479 · muse-spark</title></circle>
-<circle cx="269.0" cy="116.7" r="6" fill="transparent"><title>Meta · 2026-04-14 · 1481 · muse-spark</title></circle>
-<circle cx="274.4" cy="116.5" r="6" fill="transparent"><title>Meta · 2026-04-17 · 1481 · muse-spark</title></circle>
-<circle cx="279.8" cy="119.3" r="6" fill="transparent"><title>Meta · 2026-04-20 · 1478 · muse-spark</title></circle>
-<circle cx="283.5" cy="122.0" r="6" fill="transparent"><title>Meta · 2026-04-22 · 1476 · muse-spark</title></circle>
-<circle cx="285.3" cy="120.3" r="6" fill="transparent"><title>Meta · 2026-04-23 · 1477 · muse-spark</title></circle>
-<circle cx="292.5" cy="122.7" r="6" fill="transparent"><title>Meta · 2026-04-27 · 1475 · muse-spark</title></circle>
-<circle cx="294.3" cy="122.7" r="6" fill="transparent"><title>Meta · 2026-04-28 · 1475 · muse-spark</title></circle>
-<circle cx="296.1" cy="122.4" r="6" fill="transparent"><title>Meta · 2026-04-29 · 1475 · muse-spark</title></circle>
-<circle cx="297.9" cy="121.6" r="6" fill="transparent"><title>Meta · 2026-04-30 · 1476 · muse-spark</title></circle>
-<circle cx="299.7" cy="120.9" r="6" fill="transparent"><title>Meta · 2026-05-01 · 1477 · muse-spark</title></circle>
-<circle cx="308.8" cy="121.9" r="6" fill="transparent"><title>Meta · 2026-05-06 · 1476 · muse-spark</title></circle>
-<circle cx="310.6" cy="121.6" r="6" fill="transparent"><title>Meta · 2026-05-07 · 1476 · muse-spark</title></circle>
-<circle cx="319.6" cy="121.2" r="6" fill="transparent"><title>Meta · 2026-05-12 · 1476 · muse-spark</title></circle>
-<circle cx="323.2" cy="121.9" r="6" fill="transparent"><title>Meta · 2026-05-14 · 1476 · muse-spark</title></circle>
-<circle cx="330.5" cy="122.5" r="6" fill="transparent"><title>Meta · 2026-05-18 · 1475 · muse-spark</title></circle>
-<circle cx="332.3" cy="122.5" r="6" fill="transparent"><title>Meta · 2026-05-19 · 1475 · muse-spark</title></circle>
-<circle cx="346.7" cy="123.4" r="6" fill="transparent"><title>Meta · 2026-05-27 · 1474 · muse-spark</title></circle>
-<circle cx="359.4" cy="123.5" r="6" fill="transparent"><title>Meta · 2026-06-03 · 1474 · muse-spark</title></circle>
-<circle cx="361.2" cy="123.5" r="6" fill="transparent"><title>Meta · 2026-06-04 · 1474 · muse-spark</title></circle>
-<circle cx="363.0" cy="123.9" r="6" fill="transparent"><title>Meta · 2026-06-05 · 1473 · muse-spark</title></circle>
-<circle cx="372.1" cy="125.2" r="6" fill="transparent"><title>Meta · 2026-06-10 · 1472 · muse-spark</title></circle>
-<circle cx="382.9" cy="125.3" r="6" fill="transparent"><title>Meta · 2026-06-16 · 1472 · muse-spark</title></circle>
-<circle cx="399.2" cy="124.9" r="6" fill="transparent"><title>Meta · 2026-06-25 · 1472 · muse-spark</title></circle>
-<circle cx="411.8" cy="124.8" r="6" fill="transparent"><title>Meta · 2026-07-02 · 1473 · muse-spark</title></circle>
-<circle cx="426.3" cy="119.8" r="6" fill="transparent"><title>Meta · 2026-07-10 · 1478 · muse-spark-1.1</title></circle>
-<circle cx="429.9" cy="118.3" r="6" fill="transparent"><title>Meta · 2026-07-12 · 1479 · muse-spark-1.1</title></circle>
-<circle cx="433.5" cy="119.0" r="6" fill="transparent"><title>Meta · 2026-07-14 · 1479 · muse-spark-1.1</title></circle>
-<circle cx="437.2" cy="116.8" r="6" fill="transparent"><title>Meta · 2026-07-16 · 1481 · muse-spark-1.1</title></circle>
-<circle cx="444.4" cy="115.0" r="6" fill="transparent"><title>Meta · 2026-07-20 · 1483 · muse-spark-1.1</title></circle>
-<circle cx="446.2" cy="115.2" r="6" fill="transparent"><title>Meta · 2026-07-21 · 1483 · muse-spark-1.1</title></circle>
-<circle cx="455.2" cy="117.4" r="6" fill="transparent"><title>Meta · 2026-07-26 · 1480 · muse-spark-1.1</title></circle>
-<circle cx="457.0" cy="118.7" r="6" fill="transparent"><title>Meta · 2026-07-27 · 1479 · muse-spark-1.1</title></circle>
-<circle cx="462.5" cy="118.7" r="6" fill="transparent"><title>Meta · 2026-07-30 · 1479 · muse-spark-1.1</title></circle>
-<circle cx="467.9" cy="120.1" r="6" fill="transparent"><title>Meta · 2026-08-02 · 1478 · muse-spark-1.1</title></circle>
-<circle cx="469.7" cy="120.1" r="6" fill="transparent"><title>Meta · 2026-08-03 · 1478 · muse-spark-1.1</title></circle>
-<circle cx="475.1" cy="110.5" r="6" fill="transparent"><title>Meta · 2026-08-06 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="482.4" cy="110.1" r="6" fill="transparent"><title>Meta · 2026-08-10 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="484.2" cy="110.2" r="6" fill="transparent"><title>Meta · 2026-08-11 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="486.0" cy="110.0" r="6" fill="transparent"><title>Meta · 2026-08-12 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="498.6" cy="110.7" r="6" fill="transparent"><title>Meta · 2026-08-19 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="502.2" cy="110.9" r="6" fill="transparent"><title>Meta · 2026-08-21 · 1487 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="513.1" cy="110.2" r="6" fill="transparent"><title>Meta · 2026-08-27 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="522.1" cy="109.8" r="6" fill="transparent"><title>Meta · 2026-09-01 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="523.9" cy="109.5" r="6" fill="transparent"><title>Meta · 2026-09-02 · 1489 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="540.2" cy="109.1" r="6" fill="transparent"><title>Meta · 2026-09-11 · 1489 · muse-spark-1.2 (xHigh)</title></circle>
-<circle cx="543.8" cy="108.6" r="6" fill="transparent"><title>Meta · 2026-09-13 · 1490 · muse-spark-1.3-max</title></circle>
-<circle cx="565.5" cy="108.4" r="6" fill="transparent"><title>Meta · 2026-09-25 · 1490 · muse-spark-1.3-max</title></circle>
-<circle cx="574.6" cy="108.2" r="6" fill="transparent"><title>Meta · 2026-09-30 · 1490 · muse-spark-1.3-max</title></circle>
-<circle cx="578.2" cy="108.5" r="6" fill="transparent"><title>Meta · 2026-10-02 · 1490 · muse-spark-1.3-max</title></circle>
-<circle cx="589.0" cy="108.8" r="6" fill="transparent"><title>Meta · 2026-10-08 · 1490 · muse-spark-1.3-max</title></circle>
-<circle cx="598.1" cy="95.4" r="6" fill="transparent"><title>Meta · 2026-10-13 · 1504 · muse-wonder-max</title></circle>
-<circle cx="601.7" cy="98.1" r="6" fill="transparent"><title>Meta · 2026-10-15 · 1501 · Muse Wonder (Max)</title></circle>
-<circle cx="610.7" cy="97.4" r="6" fill="transparent"><title>Meta · 2026-10-20 · 1502 · Muse Wonder (Max)</title></circle>
-<circle cx="614.4" cy="98.5" r="6" fill="transparent"><title>Meta · 2026-10-22 · 1501 · Muse Wonder (Max)</title></circle>
-<circle cx="625.2" cy="99.8" r="6" fill="transparent"><title>Meta · 2026-10-28 · 1499 · Muse Wonder (Max)</title></circle>
-<circle cx="641.5" cy="94.2" r="6" fill="transparent"><title>Meta · 2026-11-06 · 1505 · Muse Wonder (Max)</title></circle>
-<circle cx="645.1" cy="95.0" r="6" fill="transparent"><title>Meta · 2026-11-08 · 1504 · Muse Wonder (Max)</title></circle>
-<circle cx="646.9" cy="96.1" r="6" fill="transparent"><title>Meta · 2026-11-09 · 1503 · Muse Wonder (Max)</title></circle>
-<circle cx="650.5" cy="96.2" r="6" fill="transparent"><title>Meta · 2026-11-11 · 1503 · Muse Wonder (Max)</title></circle>
-<circle cx="663.2" cy="96.6" r="6" fill="transparent"><title>Meta · 2026-11-18 · 1503 · Muse Wonder (Max)</title></circle>
-<circle cx="665.0" cy="95.9" r="6" fill="transparent"><title>Meta · 2026-11-19 · 1503 · Muse Wonder (Max)</title></circle>
-<circle cx="670.4" cy="95.6" r="6" fill="transparent"><title>Meta · 2026-11-22 · 1504 · Muse Wonder (Max)</title></circle>
-<circle cx="712.0" cy="94.7" r="6" fill="transparent"><title>Meta · 2026-12-15 · 1505 · Muse Wonder (Max)</title></circle>
-<circle cx="712.0" cy="94.7" r="4" fill="#c98500" stroke="#0d1117" stroke-width="2"/>
-<text x="726" y="59.8" font-size="12" fill="#f0efec">OpenAI <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1546</tspan></text>
-<polyline points="717,62.9 722,70.8" fill="none" stroke="#383835" stroke-width="1"/>
-<text x="726" y="74.8" font-size="12" fill="#f0efec">Google <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1538</tspan></text>
-<text x="726" y="92.4" font-size="12" fill="#f0efec">Anthropic <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1511</tspan></text>
-<polyline points="717,94.7 722,103.4" fill="none" stroke="#383835" stroke-width="1"/>
-<text x="726" y="107.4" font-size="12" fill="#f0efec">Meta <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1505</tspan></text>
+<text x="77.3" y="352" font-size="11" fill="#898781" text-anchor="middle">Jan 2026</text>
+<text x="184.0" y="352" font-size="11" fill="#898781" text-anchor="middle">Mar</text>
+<text x="294.3" y="352" font-size="11" fill="#898781" text-anchor="middle">May</text>
+<text x="404.6" y="352" font-size="11" fill="#898781" text-anchor="middle">Jul</text>
+<text x="516.7" y="352" font-size="11" fill="#898781" text-anchor="middle">Sep</text>
+<text x="627.0" y="352" font-size="11" fill="#898781" text-anchor="middle">Nov</text>
+<polyline points="52.0,112.2 53.8,113.5 57.4,113.5 61.0,113.7 73.7,113.6 91.8,114.1 124.3,116.1 127.9,116.7 142.4,102.1 147.8,103.6 149.6,103.2 151.5,103.1 160.5,102.5 162.3,102.8 165.9,102.7 167.7,102.7 169.5,102.8 171.3,102.8 175.0,102.7 176.8,102.8 178.6,102.7 187.6,103.1 189.4,103.0 191.2,102.9 193.0,102.7 202.1,109.9 211.1,108.9 214.7,108.9 216.5,109.0 218.4,109.9 229.2,109.7 238.2,108.9 241.9,109.3 250.9,110.3 254.5,110.8 256.3,111.1 263.6,110.1 269.0,110.9 274.4,110.2 278.0,109.9 279.8,109.9 287.1,110.2 288.9,110.2 290.7,110.4 292.5,110.6 294.3,110.8 303.3,111.4 305.2,111.5 314.2,113.0 317.8,114.4 325.0,115.3 326.8,112.2 341.3,115.5 354.0,116.2 355.8,116.5 357.6,115.9 366.6,117.0 377.5,117.7 393.8,117.9 406.4,115.6 420.9,117.7 424.5,117.7 428.1,117.7 431.7,117.7 439.0,117.7 440.8,116.8 449.8,117.4 451.6,117.5 457.0,117.5 462.5,117.3 464.3,118.2 469.7,117.5 476.9,116.3 478.7,116.3 480.5,116.3 493.2,107.9 496.8,108.2 507.7,108.0 516.7,107.4 518.5,103.5 534.8,104.3 538.4,104.0 560.1,104.3 569.2,67.9 572.8,67.5 583.6,67.2 592.7,67.8 596.3,68.6 605.3,68.6 608.9,74.8 619.8,61.4 636.1,62.3 639.7,62.4 641.5,63.0 645.1,62.9 657.8,63.1 659.6,62.1 665.0,62.5 706.6,62.9 712.0,63.9" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.0" cy="112.2" r="6" fill="transparent"><title>Google · 2025-12-18 · 1486 · gemini-3-pro</title></circle>
+<circle cx="53.8" cy="113.5" r="6" fill="transparent"><title>Google · 2025-12-19 · 1485 · gemini-3-pro</title></circle>
+<circle cx="57.4" cy="113.5" r="6" fill="transparent"><title>Google · 2025-12-21 · 1485 · gemini-3-pro</title></circle>
+<circle cx="61.0" cy="113.7" r="6" fill="transparent"><title>Google · 2025-12-23 · 1484 · gemini-3-pro</title></circle>
+<circle cx="73.7" cy="113.6" r="6" fill="transparent"><title>Google · 2025-12-30 · 1484 · gemini-3-pro</title></circle>
+<circle cx="91.8" cy="114.1" r="6" fill="transparent"><title>Google · 2026-01-09 · 1484 · gemini-3-pro</title></circle>
+<circle cx="124.3" cy="116.1" r="6" fill="transparent"><title>Google · 2026-01-27 · 1482 · gemini-3-pro</title></circle>
+<circle cx="127.9" cy="116.7" r="6" fill="transparent"><title>Google · 2026-01-29 · 1481 · gemini-3-pro</title></circle>
+<circle cx="142.4" cy="102.1" r="6" fill="transparent"><title>Google · 2026-02-06 · 1497 · gemini-3.1-pro-preview</title></circle>
+<circle cx="147.8" cy="103.6" r="6" fill="transparent"><title>Google · 2026-02-09 · 1495 · gemini-3.1-pro-preview</title></circle>
+<circle cx="149.6" cy="103.2" r="6" fill="transparent"><title>Google · 2026-02-10 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="151.5" cy="103.1" r="6" fill="transparent"><title>Google · 2026-02-11 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="160.5" cy="102.5" r="6" fill="transparent"><title>Google · 2026-02-16 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="162.3" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-17 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="165.9" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-19 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="167.7" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-20 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="169.5" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-21 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="171.3" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-22 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="175.0" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-24 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="176.8" cy="102.8" r="6" fill="transparent"><title>Google · 2026-02-25 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="178.6" cy="102.7" r="6" fill="transparent"><title>Google · 2026-02-26 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="187.6" cy="103.1" r="6" fill="transparent"><title>Google · 2026-03-03 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="189.4" cy="103.0" r="6" fill="transparent"><title>Google · 2026-03-04 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="191.2" cy="102.9" r="6" fill="transparent"><title>Google · 2026-03-05 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="193.0" cy="102.7" r="6" fill="transparent"><title>Google · 2026-03-06 · 1496 · gemini-3.1-pro-preview</title></circle>
+<circle cx="202.1" cy="109.9" r="6" fill="transparent"><title>Google · 2026-03-11 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="211.1" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-16 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="214.7" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-18 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="216.5" cy="109.0" r="6" fill="transparent"><title>Google · 2026-03-19 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="218.4" cy="109.9" r="6" fill="transparent"><title>Google · 2026-03-20 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="229.2" cy="109.7" r="6" fill="transparent"><title>Google · 2026-03-26 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="238.2" cy="108.9" r="6" fill="transparent"><title>Google · 2026-03-31 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="241.9" cy="109.3" r="6" fill="transparent"><title>Google · 2026-04-02 · 1489 · gemini-3.1-pro-preview</title></circle>
+<circle cx="250.9" cy="110.3" r="6" fill="transparent"><title>Google · 2026-04-07 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="254.5" cy="110.8" r="6" fill="transparent"><title>Google · 2026-04-09 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="256.3" cy="111.1" r="6" fill="transparent"><title>Google · 2026-04-10 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="263.6" cy="110.1" r="6" fill="transparent"><title>Google · 2026-04-14 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="269.0" cy="110.9" r="6" fill="transparent"><title>Google · 2026-04-17 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="274.4" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-20 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="278.0" cy="109.9" r="6" fill="transparent"><title>Google · 2026-04-22 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="279.8" cy="109.9" r="6" fill="transparent"><title>Google · 2026-04-23 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="287.1" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-27 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="288.9" cy="110.2" r="6" fill="transparent"><title>Google · 2026-04-28 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="290.7" cy="110.4" r="6" fill="transparent"><title>Google · 2026-04-29 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="292.5" cy="110.6" r="6" fill="transparent"><title>Google · 2026-04-30 · 1488 · gemini-3.1-pro-preview</title></circle>
+<circle cx="294.3" cy="110.8" r="6" fill="transparent"><title>Google · 2026-05-01 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="303.3" cy="111.4" r="6" fill="transparent"><title>Google · 2026-05-06 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="305.2" cy="111.5" r="6" fill="transparent"><title>Google · 2026-05-07 · 1487 · gemini-3.1-pro-preview</title></circle>
+<circle cx="314.2" cy="113.0" r="6" fill="transparent"><title>Google · 2026-05-12 · 1485 · gemini-3.1-pro-preview</title></circle>
+<circle cx="317.8" cy="114.4" r="6" fill="transparent"><title>Google · 2026-05-14 · 1484 · gemini-3.1-pro-preview</title></circle>
+<circle cx="325.0" cy="115.3" r="6" fill="transparent"><title>Google · 2026-05-18 · 1483 · gemini-3.1-pro-preview</title></circle>
+<circle cx="326.8" cy="112.2" r="6" fill="transparent"><title>Google · 2026-05-19 · 1486 · gemini-3.5-flash</title></circle>
+<circle cx="341.3" cy="115.5" r="6" fill="transparent"><title>Google · 2026-05-27 · 1482 · gemini-3.5-flash</title></circle>
+<circle cx="354.0" cy="116.2" r="6" fill="transparent"><title>Google · 2026-06-03 · 1482 · gemini-3.1-pro-preview</title></circle>
+<circle cx="355.8" cy="116.5" r="6" fill="transparent"><title>Google · 2026-06-04 · 1481 · gemini-3.1-pro-preview</title></circle>
+<circle cx="357.6" cy="115.9" r="6" fill="transparent"><title>Google · 2026-06-05 · 1482 · gemini-3.1-pro-preview</title></circle>
+<circle cx="366.6" cy="117.0" r="6" fill="transparent"><title>Google · 2026-06-10 · 1481 · gemini-3.1-pro-preview</title></circle>
+<circle cx="377.5" cy="117.7" r="6" fill="transparent"><title>Google · 2026-06-16 · 1480 · gemini-3.1-pro-preview</title></circle>
+<circle cx="393.8" cy="117.9" r="6" fill="transparent"><title>Google · 2026-06-25 · 1480 · gemini-3.5-flash</title></circle>
+<circle cx="406.4" cy="115.6" r="6" fill="transparent"><title>Google · 2026-07-02 · 1482 · gemini-3.5-flash</title></circle>
+<circle cx="420.9" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-10 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="424.5" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-12 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="428.1" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-14 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="431.7" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-16 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="439.0" cy="117.7" r="6" fill="transparent"><title>Google · 2026-07-20 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="440.8" cy="116.8" r="6" fill="transparent"><title>Google · 2026-07-21 · 1481 · gemini-3.6-flash</title></circle>
+<circle cx="449.8" cy="117.4" r="6" fill="transparent"><title>Google · 2026-07-26 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="451.6" cy="117.5" r="6" fill="transparent"><title>Google · 2026-07-27 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="457.0" cy="117.5" r="6" fill="transparent"><title>Google · 2026-07-30 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="462.5" cy="117.3" r="6" fill="transparent"><title>Google · 2026-08-02 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="464.3" cy="118.2" r="6" fill="transparent"><title>Google · 2026-08-03 · 1480 · gemini-3-pro</title></circle>
+<circle cx="469.7" cy="117.5" r="6" fill="transparent"><title>Google · 2026-08-06 · 1480 · gemini-3.5-flash-high</title></circle>
+<circle cx="476.9" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-10 · 1482 · gemini-3.5-flash-high</title></circle>
+<circle cx="478.7" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-11 · 1482 · gemini-3.5-flash-high</title></circle>
+<circle cx="480.5" cy="116.3" r="6" fill="transparent"><title>Google · 2026-08-12 · 1482 · gemini-3.5-flash-high</title></circle>
+<circle cx="493.2" cy="107.9" r="6" fill="transparent"><title>Google · 2026-08-19 · 1491 · gemini-3.7-flash-high</title></circle>
+<circle cx="496.8" cy="108.2" r="6" fill="transparent"><title>Google · 2026-08-21 · 1490 · gemini-3.7-flash-high</title></circle>
+<circle cx="507.7" cy="108.0" r="6" fill="transparent"><title>Google · 2026-08-27 · 1490 · gemini-3.7-flash-high</title></circle>
+<circle cx="516.7" cy="107.4" r="6" fill="transparent"><title>Google · 2026-09-01 · 1491 · gemini-3.7-flash-high</title></circle>
+<circle cx="518.5" cy="103.5" r="6" fill="transparent"><title>Google · 2026-09-02 · 1495 · gemini-3.8-flash-high</title></circle>
+<circle cx="534.8" cy="104.3" r="6" fill="transparent"><title>Google · 2026-09-11 · 1494 · gemini-3.8-flash-high</title></circle>
+<circle cx="538.4" cy="104.0" r="6" fill="transparent"><title>Google · 2026-09-13 · 1495 · gemini-3.8-flash-high</title></circle>
+<circle cx="560.1" cy="104.3" r="6" fill="transparent"><title>Google · 2026-09-25 · 1494 · gemini-3.8-flash-high</title></circle>
+<circle cx="569.2" cy="67.9" r="6" fill="transparent"><title>Google · 2026-09-30 · 1533 · gemini-4-argon-high</title></circle>
+<circle cx="572.8" cy="67.5" r="6" fill="transparent"><title>Google · 2026-10-02 · 1533 · gemini-4-argon-high</title></circle>
+<circle cx="583.6" cy="67.2" r="6" fill="transparent"><title>Google · 2026-10-08 · 1534 · gemini-4-argon-high</title></circle>
+<circle cx="592.7" cy="67.8" r="6" fill="transparent"><title>Google · 2026-10-13 · 1533 · gemini-4-argon-high</title></circle>
+<circle cx="596.3" cy="68.6" r="6" fill="transparent"><title>Google · 2026-10-15 · 1532 · Gemini 4 Argon (High)</title></circle>
+<circle cx="605.3" cy="68.6" r="6" fill="transparent"><title>Google · 2026-10-20 · 1532 · Gemini 4 Argon (High)</title></circle>
+<circle cx="608.9" cy="74.8" r="6" fill="transparent"><title>Google · 2026-10-22 · 1526 · Gemini 4 Argon (High)</title></circle>
+<circle cx="619.8" cy="61.4" r="6" fill="transparent"><title>Google · 2026-10-28 · 1540 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="636.1" cy="62.3" r="6" fill="transparent"><title>Google · 2026-11-06 · 1539 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="639.7" cy="62.4" r="6" fill="transparent"><title>Google · 2026-11-08 · 1539 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="641.5" cy="63.0" r="6" fill="transparent"><title>Google · 2026-11-09 · 1538 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="645.1" cy="62.9" r="6" fill="transparent"><title>Google · 2026-11-11 · 1538 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="657.8" cy="63.1" r="6" fill="transparent"><title>Google · 2026-11-18 · 1538 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="659.6" cy="62.1" r="6" fill="transparent"><title>Google · 2026-11-19 · 1539 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="665.0" cy="62.5" r="6" fill="transparent"><title>Google · 2026-11-22 · 1539 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="706.6" cy="62.9" r="6" fill="transparent"><title>Google · 2026-12-15 · 1538 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="712.0" cy="63.9" r="6" fill="transparent"><title>Google · 2026-12-18 · 1537 · Gemini 4 Carbon (High)</title></circle>
+<circle cx="712.0" cy="63.9" r="4" fill="#3987e5" stroke="#0d1117" stroke-width="2"/>
+<polyline points="52.0,152.1 53.8,151.7 57.4,151.6 61.0,150.1 73.7,150.6 91.8,152.9 124.3,151.0 127.9,151.8 142.4,97.7 147.8,96.6 149.6,96.1 151.5,95.6 160.5,95.1 162.3,96.1 165.9,96.2 167.7,96.3 169.5,96.1 171.3,96.1 175.0,96.9 176.8,96.9 178.6,97.5 187.6,95.4 189.4,96.3 191.2,96.4 193.0,96.8 202.1,97.3 211.1,99.9 214.7,100.1 216.5,100.0 218.4,99.8 229.2,98.3 238.2,98.5 241.9,98.8 250.9,99.6 254.5,98.8 256.3,98.4 263.6,99.7 269.0,99.3 274.4,99.8 278.0,99.1 279.8,98.8 287.1,99.5 288.9,99.5 290.7,98.8 292.5,98.5 294.3,98.8 303.3,98.9 305.2,98.5 314.2,99.1 317.8,99.3 325.0,99.1 326.8,99.0 341.3,99.6 354.0,98.6 355.8,98.7 357.6,98.5 366.6,98.4 377.5,98.4 393.8,98.8 406.4,98.2 420.9,97.9 424.5,98.0 428.1,97.9 431.7,97.6 439.0,97.3 440.8,96.6 449.8,93.4 451.6,88.1 457.0,88.1 462.5,92.2 464.3,92.2 469.7,93.7 476.9,91.7 478.7,92.4 480.5,91.7 493.2,94.2 496.8,95.0 507.7,94.5 516.7,94.3 518.5,86.1 534.8,89.2 538.4,91.9 560.1,82.3 569.2,87.8 572.8,88.0 583.6,85.1 592.7,84.4 596.3,84.2 605.3,83.8 608.9,83.8 619.8,84.1 636.1,86.3 639.7,87.0 641.5,86.8 645.1,86.2 657.8,85.8 659.6,86.9 665.0,85.7 706.6,88.4 712.0,88.9" fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.0" cy="152.1" r="6" fill="transparent"><title>Anthropic · 2025-12-18 · 1443 · claude-opus-4-5-20251101</title></circle>
+<circle cx="53.8" cy="151.7" r="6" fill="transparent"><title>Anthropic · 2025-12-19 · 1444 · claude-opus-4-5-20251101</title></circle>
+<circle cx="57.4" cy="151.6" r="6" fill="transparent"><title>Anthropic · 2025-12-21 · 1444 · claude-opus-4-5-20251101</title></circle>
+<circle cx="61.0" cy="150.1" r="6" fill="transparent"><title>Anthropic · 2025-12-23 · 1446 · claude-opus-4-5-20251101</title></circle>
+<circle cx="73.7" cy="150.6" r="6" fill="transparent"><title>Anthropic · 2025-12-30 · 1445 · claude-opus-4-5-20251101</title></circle>
+<circle cx="91.8" cy="152.9" r="6" fill="transparent"><title>Anthropic · 2026-01-09 · 1443 · claude-opus-4-5-20251101</title></circle>
+<circle cx="124.3" cy="151.0" r="6" fill="transparent"><title>Anthropic · 2026-01-27 · 1445 · claude-opus-4-5-20251101</title></circle>
+<circle cx="127.9" cy="151.8" r="6" fill="transparent"><title>Anthropic · 2026-01-29 · 1444 · claude-opus-4-5-20251101</title></circle>
+<circle cx="142.4" cy="97.7" r="6" fill="transparent"><title>Anthropic · 2026-02-06 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="147.8" cy="96.6" r="6" fill="transparent"><title>Anthropic · 2026-02-09 · 1503 · claude-opus-4-6-thinking</title></circle>
+<circle cx="149.6" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-10 · 1503 · claude-opus-4-6-thinking</title></circle>
+<circle cx="151.5" cy="95.6" r="6" fill="transparent"><title>Anthropic · 2026-02-11 · 1504 · claude-opus-4-6-thinking</title></circle>
+<circle cx="160.5" cy="95.1" r="6" fill="transparent"><title>Anthropic · 2026-02-16 · 1504 · claude-opus-4-6-thinking</title></circle>
+<circle cx="162.3" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-17 · 1503 · claude-opus-4-6-thinking</title></circle>
+<circle cx="165.9" cy="96.2" r="6" fill="transparent"><title>Anthropic · 2026-02-19 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="167.7" cy="96.3" r="6" fill="transparent"><title>Anthropic · 2026-02-20 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="169.5" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-21 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="171.3" cy="96.1" r="6" fill="transparent"><title>Anthropic · 2026-02-22 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="175.0" cy="96.9" r="6" fill="transparent"><title>Anthropic · 2026-02-24 · 1502 · claude-opus-4-6</title></circle>
+<circle cx="176.8" cy="96.9" r="6" fill="transparent"><title>Anthropic · 2026-02-25 · 1502 · claude-opus-4-6</title></circle>
+<circle cx="178.6" cy="97.5" r="6" fill="transparent"><title>Anthropic · 2026-02-26 · 1502 · claude-opus-4-6</title></circle>
+<circle cx="187.6" cy="95.4" r="6" fill="transparent"><title>Anthropic · 2026-03-03 · 1504 · claude-opus-4-6</title></circle>
+<circle cx="189.4" cy="96.3" r="6" fill="transparent"><title>Anthropic · 2026-03-04 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="191.2" cy="96.4" r="6" fill="transparent"><title>Anthropic · 2026-03-05 · 1503 · claude-opus-4-6</title></circle>
+<circle cx="193.0" cy="96.8" r="6" fill="transparent"><title>Anthropic · 2026-03-06 · 1502 · claude-opus-4-6</title></circle>
+<circle cx="202.1" cy="97.3" r="6" fill="transparent"><title>Anthropic · 2026-03-11 · 1502 · claude-opus-4-6</title></circle>
+<circle cx="211.1" cy="99.9" r="6" fill="transparent"><title>Anthropic · 2026-03-16 · 1499 · claude-opus-4-6</title></circle>
+<circle cx="214.7" cy="100.1" r="6" fill="transparent"><title>Anthropic · 2026-03-18 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="216.5" cy="100.0" r="6" fill="transparent"><title>Anthropic · 2026-03-19 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="218.4" cy="99.8" r="6" fill="transparent"><title>Anthropic · 2026-03-20 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="229.2" cy="98.3" r="6" fill="transparent"><title>Anthropic · 2026-03-26 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="238.2" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-03-31 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="241.9" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-02 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="250.9" cy="99.6" r="6" fill="transparent"><title>Anthropic · 2026-04-07 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="254.5" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-09 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="256.3" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-04-10 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="263.6" cy="99.7" r="6" fill="transparent"><title>Anthropic · 2026-04-14 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="269.0" cy="99.3" r="6" fill="transparent"><title>Anthropic · 2026-04-17 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="274.4" cy="99.8" r="6" fill="transparent"><title>Anthropic · 2026-04-20 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="278.0" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-04-22 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="279.8" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-23 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="287.1" cy="99.5" r="6" fill="transparent"><title>Anthropic · 2026-04-27 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="288.9" cy="99.5" r="6" fill="transparent"><title>Anthropic · 2026-04-28 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="290.7" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-04-29 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="292.5" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-04-30 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="294.3" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-05-01 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="303.3" cy="98.9" r="6" fill="transparent"><title>Anthropic · 2026-05-06 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="305.2" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-05-07 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="314.2" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-05-12 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="317.8" cy="99.3" r="6" fill="transparent"><title>Anthropic · 2026-05-14 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="325.0" cy="99.1" r="6" fill="transparent"><title>Anthropic · 2026-05-18 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="326.8" cy="99.0" r="6" fill="transparent"><title>Anthropic · 2026-05-19 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="341.3" cy="99.6" r="6" fill="transparent"><title>Anthropic · 2026-05-27 · 1499 · claude-opus-4-6-thinking</title></circle>
+<circle cx="354.0" cy="98.6" r="6" fill="transparent"><title>Anthropic · 2026-06-03 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="355.8" cy="98.7" r="6" fill="transparent"><title>Anthropic · 2026-06-04 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="357.6" cy="98.5" r="6" fill="transparent"><title>Anthropic · 2026-06-05 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="366.6" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-06-10 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="377.5" cy="98.4" r="6" fill="transparent"><title>Anthropic · 2026-06-16 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="393.8" cy="98.8" r="6" fill="transparent"><title>Anthropic · 2026-06-25 · 1500 · claude-opus-4-6-thinking</title></circle>
+<circle cx="406.4" cy="98.2" r="6" fill="transparent"><title>Anthropic · 2026-07-02 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="420.9" cy="97.9" r="6" fill="transparent"><title>Anthropic · 2026-07-10 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="424.5" cy="98.0" r="6" fill="transparent"><title>Anthropic · 2026-07-12 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="428.1" cy="97.9" r="6" fill="transparent"><title>Anthropic · 2026-07-14 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="431.7" cy="97.6" r="6" fill="transparent"><title>Anthropic · 2026-07-16 · 1501 · claude-opus-4-6-thinking</title></circle>
+<circle cx="439.0" cy="97.3" r="6" fill="transparent"><title>Anthropic · 2026-07-20 · 1502 · claude-opus-4-6-thinking</title></circle>
+<circle cx="440.8" cy="96.6" r="6" fill="transparent"><title>Anthropic · 2026-07-21 · 1503 · claude-opus-4-6-thinking</title></circle>
+<circle cx="449.8" cy="93.4" r="6" fill="transparent"><title>Anthropic · 2026-07-26 · 1506 · claude-opus-5-high</title></circle>
+<circle cx="451.6" cy="88.1" r="6" fill="transparent"><title>Anthropic · 2026-07-27 · 1512 · claude-opus-5-max</title></circle>
+<circle cx="457.0" cy="88.1" r="6" fill="transparent"><title>Anthropic · 2026-07-30 · 1512 · claude-opus-5-max</title></circle>
+<circle cx="462.5" cy="92.2" r="6" fill="transparent"><title>Anthropic · 2026-08-02 · 1507 · claude-opus-5-max</title></circle>
+<circle cx="464.3" cy="92.2" r="6" fill="transparent"><title>Anthropic · 2026-08-03 · 1507 · claude-opus-5-max</title></circle>
+<circle cx="469.7" cy="93.7" r="6" fill="transparent"><title>Anthropic · 2026-08-06 · 1506 · claude-opus-5-max</title></circle>
+<circle cx="476.9" cy="91.7" r="6" fill="transparent"><title>Anthropic · 2026-08-10 · 1508 · claude-opus-5-max</title></circle>
+<circle cx="478.7" cy="92.4" r="6" fill="transparent"><title>Anthropic · 2026-08-11 · 1507 · claude-opus-5-max</title></circle>
+<circle cx="480.5" cy="91.7" r="6" fill="transparent"><title>Anthropic · 2026-08-12 · 1508 · claude-opus-5-max</title></circle>
+<circle cx="493.2" cy="94.2" r="6" fill="transparent"><title>Anthropic · 2026-08-19 · 1505 · claude-opus-5-high</title></circle>
+<circle cx="496.8" cy="95.0" r="6" fill="transparent"><title>Anthropic · 2026-08-21 · 1504 · claude-opus-5-high</title></circle>
+<circle cx="507.7" cy="94.5" r="6" fill="transparent"><title>Anthropic · 2026-08-27 · 1505 · claude-opus-5-max</title></circle>
+<circle cx="516.7" cy="94.3" r="6" fill="transparent"><title>Anthropic · 2026-09-01 · 1505 · claude-opus-5-max</title></circle>
+<circle cx="518.5" cy="86.1" r="6" fill="transparent"><title>Anthropic · 2026-09-02 · 1514 · claude-fable-5.1-max</title></circle>
+<circle cx="534.8" cy="89.2" r="6" fill="transparent"><title>Anthropic · 2026-09-11 · 1510 · claude-fable-5.1-max</title></circle>
+<circle cx="538.4" cy="91.9" r="6" fill="transparent"><title>Anthropic · 2026-09-13 · 1508 · claude-fable-5.1-max</title></circle>
+<circle cx="560.1" cy="82.3" r="6" fill="transparent"><title>Anthropic · 2026-09-25 · 1518 · claude-opus-5.5-high</title></circle>
+<circle cx="569.2" cy="87.8" r="6" fill="transparent"><title>Anthropic · 2026-09-30 · 1512 · claude-opus-5.5-high</title></circle>
+<circle cx="572.8" cy="88.0" r="6" fill="transparent"><title>Anthropic · 2026-10-02 · 1512 · claude-opus-5.5-high</title></circle>
+<circle cx="583.6" cy="85.1" r="6" fill="transparent"><title>Anthropic · 2026-10-08 · 1515 · claude-opus-5.5-high</title></circle>
+<circle cx="592.7" cy="84.4" r="6" fill="transparent"><title>Anthropic · 2026-10-13 · 1516 · claude-opus-5.5-high</title></circle>
+<circle cx="596.3" cy="84.2" r="6" fill="transparent"><title>Anthropic · 2026-10-15 · 1516 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="605.3" cy="83.8" r="6" fill="transparent"><title>Anthropic · 2026-10-20 · 1516 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="608.9" cy="83.8" r="6" fill="transparent"><title>Anthropic · 2026-10-22 · 1516 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="619.8" cy="84.1" r="6" fill="transparent"><title>Anthropic · 2026-10-28 · 1516 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="636.1" cy="86.3" r="6" fill="transparent"><title>Anthropic · 2026-11-06 · 1513 · Claude Fable 5.1 (Max)</title></circle>
+<circle cx="639.7" cy="87.0" r="6" fill="transparent"><title>Anthropic · 2026-11-08 · 1513 · Claude Fable 5.1 (Max)</title></circle>
+<circle cx="641.5" cy="86.8" r="6" fill="transparent"><title>Anthropic · 2026-11-09 · 1513 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="645.1" cy="86.2" r="6" fill="transparent"><title>Anthropic · 2026-11-11 · 1514 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="657.8" cy="85.8" r="6" fill="transparent"><title>Anthropic · 2026-11-18 · 1514 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="659.6" cy="86.9" r="6" fill="transparent"><title>Anthropic · 2026-11-19 · 1513 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="665.0" cy="85.7" r="6" fill="transparent"><title>Anthropic · 2026-11-22 · 1514 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="706.6" cy="88.4" r="6" fill="transparent"><title>Anthropic · 2026-12-15 · 1511 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="712.0" cy="88.9" r="6" fill="transparent"><title>Anthropic · 2026-12-18 · 1511 · Claude Opus 5.5 (High)</title></circle>
+<circle cx="712.0" cy="88.9" r="4" fill="#d95926" stroke="#0d1117" stroke-width="2"/>
+<polyline points="52.0,150.1 53.8,151.2 57.4,151.8 61.0,153.0 73.7,150.3 91.8,151.2 124.3,151.2 127.9,150.6 142.4,151.4 147.8,150.9 149.6,151.3 151.5,152.0 160.5,133.8 162.3,131.5 165.9,148.7 167.7,148.6 169.5,151.9 171.3,151.9 175.0,151.6 176.8,151.5 178.6,151.1 187.6,152.9 189.4,152.1 191.2,151.3 193.0,153.6 202.1,147.8 211.1,122.1 214.7,121.8 216.5,121.9 218.4,122.5 229.2,123.4 238.2,123.9 241.9,122.3 250.9,123.6 254.5,123.3 256.3,123.2 263.6,125.5 269.0,125.3 274.4,124.6 278.0,124.6 279.8,125.3 287.1,123.7 288.9,123.7 290.7,124.2 292.5,124.1 294.3,124.6 303.3,127.4 305.2,128.0 314.2,126.9 317.8,126.7 325.0,126.0 326.8,125.9 341.3,125.0 354.0,126.2 355.8,126.4 357.6,126.4 366.6,126.3 377.5,127.3 393.8,127.6 406.4,127.5 420.9,128.5 424.5,127.8 428.1,127.3 431.7,127.4 439.0,127.2 440.8,127.3 449.8,127.1 451.6,127.3 457.0,127.3 462.5,126.7 464.3,126.7 469.7,127.0 476.9,127.1 478.7,127.0 480.5,126.6 493.2,126.8 496.8,126.4 507.7,125.9 516.7,125.7 518.5,126.0 534.8,126.4 538.4,126.3 560.1,126.1 569.2,126.1 572.8,126.0 583.6,125.8 592.7,125.9 596.3,125.9 605.3,125.9 608.9,125.8 619.8,125.7 636.1,125.9 639.7,126.2 641.5,126.1 645.1,126.1 657.8,126.2 659.6,126.4 665.0,126.3 706.6,55.8 712.0,56.5" fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.0" cy="150.1" r="6" fill="transparent"><title>OpenAI · 2025-12-18 · 1446 · gpt-5.1-high</title></circle>
+<circle cx="53.8" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2025-12-19 · 1445 · gpt-5.1-high</title></circle>
+<circle cx="57.4" cy="151.8" r="6" fill="transparent"><title>OpenAI · 2025-12-21 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="61.0" cy="153.0" r="6" fill="transparent"><title>OpenAI · 2025-12-23 · 1443 · gpt-5.1-high</title></circle>
+<circle cx="73.7" cy="150.3" r="6" fill="transparent"><title>OpenAI · 2025-12-30 · 1445 · gpt-5.1-high</title></circle>
+<circle cx="91.8" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2026-01-09 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="124.3" cy="151.2" r="6" fill="transparent"><title>OpenAI · 2026-01-27 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="127.9" cy="150.6" r="6" fill="transparent"><title>OpenAI · 2026-01-29 · 1445 · gpt-5.1-high</title></circle>
+<circle cx="142.4" cy="151.4" r="6" fill="transparent"><title>OpenAI · 2026-02-06 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="147.8" cy="150.9" r="6" fill="transparent"><title>OpenAI · 2026-02-09 · 1445 · gpt-5.1-high</title></circle>
+<circle cx="149.6" cy="151.3" r="6" fill="transparent"><title>OpenAI · 2026-02-10 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="151.5" cy="152.0" r="6" fill="transparent"><title>OpenAI · 2026-02-11 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="160.5" cy="133.8" r="6" fill="transparent"><title>OpenAI · 2026-02-16 · 1463 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="162.3" cy="131.5" r="6" fill="transparent"><title>OpenAI · 2026-02-17 · 1465 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="165.9" cy="148.7" r="6" fill="transparent"><title>OpenAI · 2026-02-19 · 1447 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="167.7" cy="148.6" r="6" fill="transparent"><title>OpenAI · 2026-02-20 · 1447 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="169.5" cy="151.9" r="6" fill="transparent"><title>OpenAI · 2026-02-21 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="171.3" cy="151.9" r="6" fill="transparent"><title>OpenAI · 2026-02-22 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="175.0" cy="151.6" r="6" fill="transparent"><title>OpenAI · 2026-02-24 · 1444 · gpt-5.1-high</title></circle>
+<circle cx="176.8" cy="151.5" r="6" fill="transparent"><title>OpenAI · 2026-02-25 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="178.6" cy="151.1" r="6" fill="transparent"><title>OpenAI · 2026-02-26 · 1445 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="187.6" cy="152.9" r="6" fill="transparent"><title>OpenAI · 2026-03-03 · 1443 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="189.4" cy="152.1" r="6" fill="transparent"><title>OpenAI · 2026-03-04 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="191.2" cy="151.3" r="6" fill="transparent"><title>OpenAI · 2026-03-05 · 1444 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="193.0" cy="153.6" r="6" fill="transparent"><title>OpenAI · 2026-03-06 · 1442 · gpt-5.2-chat-latest-20260210</title></circle>
+<circle cx="202.1" cy="147.8" r="6" fill="transparent"><title>OpenAI · 2026-03-11 · 1448 · gpt-5.4</title></circle>
+<circle cx="211.1" cy="122.1" r="6" fill="transparent"><title>OpenAI · 2026-03-16 · 1475 · gpt-5.4-high</title></circle>
+<circle cx="214.7" cy="121.8" r="6" fill="transparent"><title>OpenAI · 2026-03-18 · 1476 · gpt-5.4-high</title></circle>
+<circle cx="216.5" cy="121.9" r="6" fill="transparent"><title>OpenAI · 2026-03-19 · 1476 · gpt-5.4-high</title></circle>
+<circle cx="218.4" cy="122.5" r="6" fill="transparent"><title>OpenAI · 2026-03-20 · 1475 · gpt-5.4-high</title></circle>
+<circle cx="229.2" cy="123.4" r="6" fill="transparent"><title>OpenAI · 2026-03-26 · 1474 · gpt-5.4-high</title></circle>
+<circle cx="238.2" cy="123.9" r="6" fill="transparent"><title>OpenAI · 2026-03-31 · 1473 · gpt-5.4-high</title></circle>
+<circle cx="241.9" cy="122.3" r="6" fill="transparent"><title>OpenAI · 2026-04-02 · 1475 · gpt-5.4-high</title></circle>
+<circle cx="250.9" cy="123.6" r="6" fill="transparent"><title>OpenAI · 2026-04-07 · 1474 · gpt-5.4-high</title></circle>
+<circle cx="254.5" cy="123.3" r="6" fill="transparent"><title>OpenAI · 2026-04-09 · 1474 · gpt-5.4-high</title></circle>
+<circle cx="256.3" cy="123.2" r="6" fill="transparent"><title>OpenAI · 2026-04-10 · 1474 · gpt-5.4-high</title></circle>
+<circle cx="263.6" cy="125.5" r="6" fill="transparent"><title>OpenAI · 2026-04-14 · 1472 · gpt-5.4-high</title></circle>
+<circle cx="269.0" cy="125.3" r="6" fill="transparent"><title>OpenAI · 2026-04-17 · 1472 · gpt-5.4-high</title></circle>
+<circle cx="274.4" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-04-20 · 1473 · gpt-5.4-high</title></circle>
+<circle cx="278.0" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-04-22 · 1473 · gpt-5.4-high</title></circle>
+<circle cx="279.8" cy="125.3" r="6" fill="transparent"><title>OpenAI · 2026-04-23 · 1472 · gpt-5.4-high</title></circle>
+<circle cx="287.1" cy="123.7" r="6" fill="transparent"><title>OpenAI · 2026-04-27 · 1474 · gpt-5.5-high</title></circle>
+<circle cx="288.9" cy="123.7" r="6" fill="transparent"><title>OpenAI · 2026-04-28 · 1474 · gpt-5.5-high</title></circle>
+<circle cx="290.7" cy="124.2" r="6" fill="transparent"><title>OpenAI · 2026-04-29 · 1473 · gpt-5.5-high</title></circle>
+<circle cx="292.5" cy="124.1" r="6" fill="transparent"><title>OpenAI · 2026-04-30 · 1473 · gpt-5.5-high</title></circle>
+<circle cx="294.3" cy="124.6" r="6" fill="transparent"><title>OpenAI · 2026-05-01 · 1473 · gpt-5.5-high</title></circle>
+<circle cx="303.3" cy="127.4" r="6" fill="transparent"><title>OpenAI · 2026-05-06 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="305.2" cy="128.0" r="6" fill="transparent"><title>OpenAI · 2026-05-07 · 1469 · gpt-5.4-high</title></circle>
+<circle cx="314.2" cy="126.9" r="6" fill="transparent"><title>OpenAI · 2026-05-12 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="317.8" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-05-14 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="325.0" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-05-18 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="326.8" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-05-19 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="341.3" cy="125.0" r="6" fill="transparent"><title>OpenAI · 2026-05-27 · 1472 · gpt-5.4-high</title></circle>
+<circle cx="354.0" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-06-03 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="355.8" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-06-04 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="357.6" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-06-05 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="366.6" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-06-10 · 1471 · gpt-5.4-high</title></circle>
+<circle cx="377.5" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-06-16 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="393.8" cy="127.6" r="6" fill="transparent"><title>OpenAI · 2026-06-25 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="406.4" cy="127.5" r="6" fill="transparent"><title>OpenAI · 2026-07-02 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="420.9" cy="128.5" r="6" fill="transparent"><title>OpenAI · 2026-07-10 · 1469 · gpt-5.5-high</title></circle>
+<circle cx="424.5" cy="127.8" r="6" fill="transparent"><title>OpenAI · 2026-07-12 · 1469 · gpt-5.5-high</title></circle>
+<circle cx="428.1" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-14 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="431.7" cy="127.4" r="6" fill="transparent"><title>OpenAI · 2026-07-16 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="439.0" cy="127.2" r="6" fill="transparent"><title>OpenAI · 2026-07-20 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="440.8" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-21 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="449.8" cy="127.1" r="6" fill="transparent"><title>OpenAI · 2026-07-26 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="451.6" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-27 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="457.0" cy="127.3" r="6" fill="transparent"><title>OpenAI · 2026-07-30 · 1470 · gpt-5.4-high</title></circle>
+<circle cx="462.5" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-08-02 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="464.3" cy="126.7" r="6" fill="transparent"><title>OpenAI · 2026-08-03 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="469.7" cy="127.0" r="6" fill="transparent"><title>OpenAI · 2026-08-06 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="476.9" cy="127.1" r="6" fill="transparent"><title>OpenAI · 2026-08-10 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="478.7" cy="127.0" r="6" fill="transparent"><title>OpenAI · 2026-08-11 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="480.5" cy="126.6" r="6" fill="transparent"><title>OpenAI · 2026-08-12 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="493.2" cy="126.8" r="6" fill="transparent"><title>OpenAI · 2026-08-19 · 1470 · gpt-5.5-high</title></circle>
+<circle cx="496.8" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-08-21 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="507.7" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-08-27 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="516.7" cy="125.7" r="6" fill="transparent"><title>OpenAI · 2026-09-01 · 1472 · gpt-5.5-high</title></circle>
+<circle cx="518.5" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-09-02 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="534.8" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-09-11 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="538.4" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-09-13 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="560.1" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-09-25 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="569.2" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-09-30 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="572.8" cy="126.0" r="6" fill="transparent"><title>OpenAI · 2026-10-02 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="583.6" cy="125.8" r="6" fill="transparent"><title>OpenAI · 2026-10-08 · 1472 · gpt-5.5-high</title></circle>
+<circle cx="592.7" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-13 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="596.3" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-15 · 1471 · gpt-5.5-high</title></circle>
+<circle cx="605.3" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-10-20 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="608.9" cy="125.8" r="6" fill="transparent"><title>OpenAI · 2026-10-22 · 1472 · GPT-5.5 (High)</title></circle>
+<circle cx="619.8" cy="125.7" r="6" fill="transparent"><title>OpenAI · 2026-10-28 · 1472 · GPT-5.5 (High)</title></circle>
+<circle cx="636.1" cy="125.9" r="6" fill="transparent"><title>OpenAI · 2026-11-06 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="639.7" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-11-08 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="641.5" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-11-09 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="645.1" cy="126.1" r="6" fill="transparent"><title>OpenAI · 2026-11-11 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="657.8" cy="126.2" r="6" fill="transparent"><title>OpenAI · 2026-11-18 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="659.6" cy="126.4" r="6" fill="transparent"><title>OpenAI · 2026-11-19 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="665.0" cy="126.3" r="6" fill="transparent"><title>OpenAI · 2026-11-22 · 1471 · GPT-5.5 (High)</title></circle>
+<circle cx="706.6" cy="55.8" r="6" fill="transparent"><title>OpenAI · 2026-12-15 · 1546 · GPT-6.3 Astra (Max)</title></circle>
+<circle cx="712.0" cy="56.5" r="6" fill="transparent"><title>OpenAI · 2026-12-18 · 1545 · GPT-6.3 Astra (Max)</title></circle>
+<circle cx="712.0" cy="56.5" r="4" fill="#199e70" stroke="#0d1117" stroke-width="2"/>
+<polyline points="52.0,298.0 53.8,298.1 57.4,298.1 61.0,297.9 73.7,298.0 91.8,297.9 124.3,298.0 127.9,298.0 142.4,298.0 147.8,298.0 149.6,298.0 151.5,297.9 160.5,298.0 162.3,298.0 165.9,298.0 167.7,298.0 169.5,298.0 171.3,298.0 175.0,298.0 176.8,298.0 178.6,298.0 187.6,298.0 189.4,298.0 191.2,298.0 193.0,298.0 202.1,298.0 211.1,297.5 214.7,298.7 216.5,298.7 218.4,298.7 229.2,298.8 238.2,298.7 241.9,298.7 250.9,298.8 254.5,124.6 256.3,119.1 263.6,116.7 269.0,116.5 274.4,119.3 278.0,122.0 279.8,120.3 287.1,122.7 288.9,122.7 290.7,122.4 292.5,121.6 294.3,120.9 303.3,121.9 305.2,121.6 314.2,121.2 317.8,121.9 325.0,122.5 326.8,122.5 341.3,123.4 354.0,123.5 355.8,123.5 357.6,123.9 366.6,125.2 377.5,125.3 393.8,124.9 406.4,124.8 420.9,119.8 424.5,118.3 428.1,119.0 431.7,116.8 439.0,115.0 440.8,115.2 449.8,117.4 451.6,118.7 457.0,118.7 462.5,120.1 464.3,120.1 469.7,110.5 476.9,110.1 478.7,110.2 480.5,110.0 493.2,110.7 496.8,110.9 507.7,110.2 516.7,109.8 518.5,109.5 534.8,109.1 538.4,108.6 560.1,108.4 569.2,108.2 572.8,108.5 583.6,108.8 592.7,95.4 596.3,98.1 605.3,97.4 608.9,98.5 619.8,99.8 636.1,94.2 639.7,95.0 641.5,96.1 645.1,96.2 657.8,96.6 659.6,95.9 665.0,95.6 706.6,94.7 712.0,94.5" fill="none" stroke="#c98500" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2025-12-18 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="53.8" cy="298.1" r="6" fill="transparent"><title>Meta · 2025-12-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="57.4" cy="298.1" r="6" fill="transparent"><title>Meta · 2025-12-21 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="61.0" cy="297.9" r="6" fill="transparent"><title>Meta · 2025-12-23 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="73.7" cy="298.0" r="6" fill="transparent"><title>Meta · 2025-12-30 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="91.8" cy="297.9" r="6" fill="transparent"><title>Meta · 2026-01-09 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="124.3" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-01-27 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="127.9" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-01-29 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="142.4" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-06 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="147.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-09 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="149.6" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-10 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="151.5" cy="297.9" r="6" fill="transparent"><title>Meta · 2026-02-11 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="160.5" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-16 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="162.3" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-17 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="165.9" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="167.7" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-20 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="169.5" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-21 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="171.3" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-22 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="175.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-24 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="176.8" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-25 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="178.6" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-02-26 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="187.6" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-03 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="189.4" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-04 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="191.2" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-05 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="193.0" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-06 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="202.1" cy="298.0" r="6" fill="transparent"><title>Meta · 2026-03-11 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="211.1" cy="297.5" r="6" fill="transparent"><title>Meta · 2026-03-16 · 1289 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="214.7" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-18 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="216.5" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-19 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="218.4" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-20 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="229.2" cy="298.8" r="6" fill="transparent"><title>Meta · 2026-03-26 · 1287 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="238.2" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-03-31 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="241.9" cy="298.7" r="6" fill="transparent"><title>Meta · 2026-04-02 · 1288 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="250.9" cy="298.8" r="6" fill="transparent"><title>Meta · 2026-04-07 · 1287 · llama-4-maverick-17b-128e-instruct</title></circle>
+<circle cx="254.5" cy="124.6" r="6" fill="transparent"><title>Meta · 2026-04-09 · 1473 · muse-spark</title></circle>
+<circle cx="256.3" cy="119.1" r="6" fill="transparent"><title>Meta · 2026-04-10 · 1479 · muse-spark</title></circle>
+<circle cx="263.6" cy="116.7" r="6" fill="transparent"><title>Meta · 2026-04-14 · 1481 · muse-spark</title></circle>
+<circle cx="269.0" cy="116.5" r="6" fill="transparent"><title>Meta · 2026-04-17 · 1481 · muse-spark</title></circle>
+<circle cx="274.4" cy="119.3" r="6" fill="transparent"><title>Meta · 2026-04-20 · 1478 · muse-spark</title></circle>
+<circle cx="278.0" cy="122.0" r="6" fill="transparent"><title>Meta · 2026-04-22 · 1476 · muse-spark</title></circle>
+<circle cx="279.8" cy="120.3" r="6" fill="transparent"><title>Meta · 2026-04-23 · 1477 · muse-spark</title></circle>
+<circle cx="287.1" cy="122.7" r="6" fill="transparent"><title>Meta · 2026-04-27 · 1475 · muse-spark</title></circle>
+<circle cx="288.9" cy="122.7" r="6" fill="transparent"><title>Meta · 2026-04-28 · 1475 · muse-spark</title></circle>
+<circle cx="290.7" cy="122.4" r="6" fill="transparent"><title>Meta · 2026-04-29 · 1475 · muse-spark</title></circle>
+<circle cx="292.5" cy="121.6" r="6" fill="transparent"><title>Meta · 2026-04-30 · 1476 · muse-spark</title></circle>
+<circle cx="294.3" cy="120.9" r="6" fill="transparent"><title>Meta · 2026-05-01 · 1477 · muse-spark</title></circle>
+<circle cx="303.3" cy="121.9" r="6" fill="transparent"><title>Meta · 2026-05-06 · 1476 · muse-spark</title></circle>
+<circle cx="305.2" cy="121.6" r="6" fill="transparent"><title>Meta · 2026-05-07 · 1476 · muse-spark</title></circle>
+<circle cx="314.2" cy="121.2" r="6" fill="transparent"><title>Meta · 2026-05-12 · 1476 · muse-spark</title></circle>
+<circle cx="317.8" cy="121.9" r="6" fill="transparent"><title>Meta · 2026-05-14 · 1476 · muse-spark</title></circle>
+<circle cx="325.0" cy="122.5" r="6" fill="transparent"><title>Meta · 2026-05-18 · 1475 · muse-spark</title></circle>
+<circle cx="326.8" cy="122.5" r="6" fill="transparent"><title>Meta · 2026-05-19 · 1475 · muse-spark</title></circle>
+<circle cx="341.3" cy="123.4" r="6" fill="transparent"><title>Meta · 2026-05-27 · 1474 · muse-spark</title></circle>
+<circle cx="354.0" cy="123.5" r="6" fill="transparent"><title>Meta · 2026-06-03 · 1474 · muse-spark</title></circle>
+<circle cx="355.8" cy="123.5" r="6" fill="transparent"><title>Meta · 2026-06-04 · 1474 · muse-spark</title></circle>
+<circle cx="357.6" cy="123.9" r="6" fill="transparent"><title>Meta · 2026-06-05 · 1473 · muse-spark</title></circle>
+<circle cx="366.6" cy="125.2" r="6" fill="transparent"><title>Meta · 2026-06-10 · 1472 · muse-spark</title></circle>
+<circle cx="377.5" cy="125.3" r="6" fill="transparent"><title>Meta · 2026-06-16 · 1472 · muse-spark</title></circle>
+<circle cx="393.8" cy="124.9" r="6" fill="transparent"><title>Meta · 2026-06-25 · 1472 · muse-spark</title></circle>
+<circle cx="406.4" cy="124.8" r="6" fill="transparent"><title>Meta · 2026-07-02 · 1473 · muse-spark</title></circle>
+<circle cx="420.9" cy="119.8" r="6" fill="transparent"><title>Meta · 2026-07-10 · 1478 · muse-spark-1.1</title></circle>
+<circle cx="424.5" cy="118.3" r="6" fill="transparent"><title>Meta · 2026-07-12 · 1479 · muse-spark-1.1</title></circle>
+<circle cx="428.1" cy="119.0" r="6" fill="transparent"><title>Meta · 2026-07-14 · 1479 · muse-spark-1.1</title></circle>
+<circle cx="431.7" cy="116.8" r="6" fill="transparent"><title>Meta · 2026-07-16 · 1481 · muse-spark-1.1</title></circle>
+<circle cx="439.0" cy="115.0" r="6" fill="transparent"><title>Meta · 2026-07-20 · 1483 · muse-spark-1.1</title></circle>
+<circle cx="440.8" cy="115.2" r="6" fill="transparent"><title>Meta · 2026-07-21 · 1483 · muse-spark-1.1</title></circle>
+<circle cx="449.8" cy="117.4" r="6" fill="transparent"><title>Meta · 2026-07-26 · 1480 · muse-spark-1.1</title></circle>
+<circle cx="451.6" cy="118.7" r="6" fill="transparent"><title>Meta · 2026-07-27 · 1479 · muse-spark-1.1</title></circle>
+<circle cx="457.0" cy="118.7" r="6" fill="transparent"><title>Meta · 2026-07-30 · 1479 · muse-spark-1.1</title></circle>
+<circle cx="462.5" cy="120.1" r="6" fill="transparent"><title>Meta · 2026-08-02 · 1478 · muse-spark-1.1</title></circle>
+<circle cx="464.3" cy="120.1" r="6" fill="transparent"><title>Meta · 2026-08-03 · 1478 · muse-spark-1.1</title></circle>
+<circle cx="469.7" cy="110.5" r="6" fill="transparent"><title>Meta · 2026-08-06 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="476.9" cy="110.1" r="6" fill="transparent"><title>Meta · 2026-08-10 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="478.7" cy="110.2" r="6" fill="transparent"><title>Meta · 2026-08-11 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="480.5" cy="110.0" r="6" fill="transparent"><title>Meta · 2026-08-12 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="493.2" cy="110.7" r="6" fill="transparent"><title>Meta · 2026-08-19 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="496.8" cy="110.9" r="6" fill="transparent"><title>Meta · 2026-08-21 · 1487 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="507.7" cy="110.2" r="6" fill="transparent"><title>Meta · 2026-08-27 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="516.7" cy="109.8" r="6" fill="transparent"><title>Meta · 2026-09-01 · 1488 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="518.5" cy="109.5" r="6" fill="transparent"><title>Meta · 2026-09-02 · 1489 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="534.8" cy="109.1" r="6" fill="transparent"><title>Meta · 2026-09-11 · 1489 · muse-spark-1.2 (xHigh)</title></circle>
+<circle cx="538.4" cy="108.6" r="6" fill="transparent"><title>Meta · 2026-09-13 · 1490 · muse-spark-1.3-max</title></circle>
+<circle cx="560.1" cy="108.4" r="6" fill="transparent"><title>Meta · 2026-09-25 · 1490 · muse-spark-1.3-max</title></circle>
+<circle cx="569.2" cy="108.2" r="6" fill="transparent"><title>Meta · 2026-09-30 · 1490 · muse-spark-1.3-max</title></circle>
+<circle cx="572.8" cy="108.5" r="6" fill="transparent"><title>Meta · 2026-10-02 · 1490 · muse-spark-1.3-max</title></circle>
+<circle cx="583.6" cy="108.8" r="6" fill="transparent"><title>Meta · 2026-10-08 · 1490 · muse-spark-1.3-max</title></circle>
+<circle cx="592.7" cy="95.4" r="6" fill="transparent"><title>Meta · 2026-10-13 · 1504 · muse-wonder-max</title></circle>
+<circle cx="596.3" cy="98.1" r="6" fill="transparent"><title>Meta · 2026-10-15 · 1501 · Muse Wonder (Max)</title></circle>
+<circle cx="605.3" cy="97.4" r="6" fill="transparent"><title>Meta · 2026-10-20 · 1502 · Muse Wonder (Max)</title></circle>
+<circle cx="608.9" cy="98.5" r="6" fill="transparent"><title>Meta · 2026-10-22 · 1501 · Muse Wonder (Max)</title></circle>
+<circle cx="619.8" cy="99.8" r="6" fill="transparent"><title>Meta · 2026-10-28 · 1499 · Muse Wonder (Max)</title></circle>
+<circle cx="636.1" cy="94.2" r="6" fill="transparent"><title>Meta · 2026-11-06 · 1505 · Muse Wonder (Max)</title></circle>
+<circle cx="639.7" cy="95.0" r="6" fill="transparent"><title>Meta · 2026-11-08 · 1504 · Muse Wonder (Max)</title></circle>
+<circle cx="641.5" cy="96.1" r="6" fill="transparent"><title>Meta · 2026-11-09 · 1503 · Muse Wonder (Max)</title></circle>
+<circle cx="645.1" cy="96.2" r="6" fill="transparent"><title>Meta · 2026-11-11 · 1503 · Muse Wonder (Max)</title></circle>
+<circle cx="657.8" cy="96.6" r="6" fill="transparent"><title>Meta · 2026-11-18 · 1503 · Muse Wonder (Max)</title></circle>
+<circle cx="659.6" cy="95.9" r="6" fill="transparent"><title>Meta · 2026-11-19 · 1503 · Muse Wonder (Max)</title></circle>
+<circle cx="665.0" cy="95.6" r="6" fill="transparent"><title>Meta · 2026-11-22 · 1504 · Muse Wonder (Max)</title></circle>
+<circle cx="706.6" cy="94.7" r="6" fill="transparent"><title>Meta · 2026-12-15 · 1505 · Muse Wonder (Max)</title></circle>
+<circle cx="712.0" cy="94.5" r="6" fill="transparent"><title>Meta · 2026-12-18 · 1505 · Muse Wonder (Max)</title></circle>
+<circle cx="712.0" cy="94.5" r="4" fill="#c98500" stroke="#0d1117" stroke-width="2"/>
+<text x="726" y="60.5" font-size="12" fill="#f0efec">OpenAI <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1545</tspan></text>
+<polyline points="717,63.9 722,71.5" fill="none" stroke="#383835" stroke-width="1"/>
+<text x="726" y="75.5" font-size="12" fill="#f0efec">Google <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1537</tspan></text>
+<text x="726" y="92.9" font-size="12" fill="#f0efec">Anthropic <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1511</tspan></text>
+<polyline points="717,94.5 722,103.9" fill="none" stroke="#383835" stroke-width="1"/>
+<text x="726" y="107.9" font-size="12" fill="#f0efec">Meta <tspan fill="#c3c2b7" style="font-variant-numeric:tabular-nums">1505</tspan></text>
 </svg>
