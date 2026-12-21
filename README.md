@@ -12,19 +12,19 @@ Each day a GitHub Action pulls human-preference rankings (LMArena), a benchmark-
 ## Today
 
 <!-- pulse:start -->
-_Snapshot 2026-12-20 · LMArena published 2026-12-18_
+_Snapshot 2026-12-21 · LMArena published 2026-12-18_
 
 | Model | LMArena text | LMArena WebDev | Epoch ECI | Providers | Uptime 24h | Cheapest output $/M | Precision |
 |---|---|---|---|---|---|---|---|
-| Gemini 4 Argon | #3 (1531) | #23 | 166.47 | 2 | 100% | $20.00 | — |
+| Gemini 4 Argon | #3 (1531) | #23 | 166.47 | 2 | 95.8% | $20.00 | — |
 | Claude Opus 5.5 | #5 (1511) | #2 | 168.18 | 6 | 100% | $20.00 | — |
 | Claude Fable 5.1 | #6 (1511) | #12 | 166.36 | 3 | 100% | $50.00 | — |
-| Claude Sonnet 5.5 | #36 (1470) | #5 | 166.01 | 5 | 100% | $10.00 | — |
+| Claude Sonnet 5.5 | #36 (1470) | #5 | 166.01 | 5 | 99.9% | $10.00 | — |
 | GPT-6.1 Sol | #67 (1446) | #11 | 168.29 | 6 | 99.8% | $5.00 | — |
 | GPT-6 Astra | #75 (1444) | #6 | 169.14 | 6 | 100% | $25.00 | — |
-| Muse Wonder | #9 (1505) | #35 | 161.45 | 2 | 99.9% | $20.00 | — |
-| Grok 4.7 | #170 (1399) | #36 | 156.57 | 6 | 98.4% | $6.00 | — |
-| Kimi K3 | #31 (1475) | #29 | 158.48 | 31 | 99.5% | $7.50 | fp4/fp8/mxfp4 |
+| Muse Wonder | #9 (1505) | #35 | 161.45 | 2 | 100% | $20.00 | — |
+| Grok 4.7 | #170 (1399) | #36 | 156.57 | 6 | 96.9% | $6.00 | — |
+| Kimi K3 | #31 (1475) | #29 | 158.48 | 31 | 99.6% | $7.50 | fp4/fp8/mxfp4 |
 | Gemma 4 31B (open) | #76 (1443) | #133 | — | 23 | 98.9% | $0.10 | bf16/fp4/fp8/nvfp4 |
 
 **Changes since the last snapshot**
