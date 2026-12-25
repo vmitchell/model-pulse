@@ -12,38 +12,30 @@ Each day a GitHub Action pulls human-preference rankings (LMArena), a benchmark-
 ## Today
 
 <!-- pulse:start -->
-_Snapshot 2026-12-24 · LMArena published 2026-12-23_
+_Snapshot 2026-12-25 · LMArena published 2026-12-24_
 
 | Model | LMArena text | LMArena WebDev | Epoch ECI | Providers | Uptime 24h | Cheapest output $/M | Precision |
 |---|---|---|---|---|---|---|---|
 | Gemini 4 Argon | #3 (1531) | #25 | 166.5 | 2 | 100% | $20.00 | — |
 | Claude Opus 5.5 | #6 (1510) | #3 | 168.29 | 6 | 100% | $20.00 | — |
 | Claude Fable 5.1 | #5 (1511) | #14 | 166.26 | 3 | 100% | $50.00 | — |
-| Claude Sonnet 5.5 | #38 (1470) | #7 | 165.94 | 5 | 100% | $10.00 | — |
-| GPT-6.1 Sol | #67 (1446) | #13 | 168 | 6 | 99.7% | $5.00 | — |
-| GPT-6 Astra | #75 (1443) | #8 | 169.43 | 6 | 100% | $25.00 | — |
-| Muse Wonder | #9 (1505) | #38 | 161.66 | 3 | 99% | $20.00 | — |
-| Grok 4.7 | #172 (1399) | #39 | 156.2 | 6 | 99.9% | $6.00 | — |
-| Kimi K3 | #31 (1475) | #31 | 158.36 | 30 | 98.8% | $7.50 | fp4/fp8/mxfp4/nvfp4 |
-| Gemma 4 31B (open) | #77 (1443) | #138 | — | 22 | 99.4% | $0.10 | bf16/fp4/fp8/nvfp4 |
+| Claude Sonnet 5.5 | #37 (1470) | #7 | 165.94 | 5 | 100% | $10.00 | — |
+| GPT-6.1 Sol | #68 (1446) | #13 | 168 | 6 | 99.9% | $5.00 | — |
+| GPT-6 Astra | #77 (1443) | #8 | 169.43 | 6 | 100% | $25.00 | — |
+| Muse Wonder | #7 (1507) | #38 | 161.66 | 3 | 88.4% | $20.00 | — |
+| Grok 4.7 | #173 (1400) | #39 | 156.2 | 6 | 100% | $6.00 | — |
+| Kimi K3 | #31 (1475) | #31 | 158.36 | 29 | 99.7% | $7.50 | fp4/fp8/mxfp4/nvfp4 |
+| Gemma 4 31B (open) | #78 (1443) | #138 | — | 22 | 99% | $0.10 | bf16/fp4/fp8/nvfp4 |
 
 **Changes since the last snapshot**
 
-- Gemini 4 Argon: WebDev rank 24 → 25
-- Claude Opus 5.5: WebDev rank 2 → 3
-- Claude Sonnet 5.5: LMArena text rank 36 → 38
-- Claude Sonnet 5.5: WebDev rank 6 → 7
-- GPT-6.1 Sol: WebDev rank 12 → 13
-- GPT-6 Astra: WebDev rank 7 → 8
-- Muse Wonder: WebDev rank 37 → 38
-- Muse Wonder: providers 2 → 3
-- Grok 4.7: LMArena text rank 171 → 172
-- Kimi K3: LMArena text rank 32 → 31
-- Kimi K3: WebDev rank 30 → 31
-- Kimi K3: providers 31 → 30
-- Gemma 4 31B (open): LMArena text rank 76 → 77
-- Gemma 4 31B (open): WebDev rank 137 → 138
-- Gemma 4 31B (open): providers 23 → 22
+- Claude Sonnet 5.5: LMArena text rank 38 → 37
+- GPT-6.1 Sol: LMArena text rank 67 → 68
+- GPT-6 Astra: LMArena text rank 75 → 77
+- Muse Wonder: LMArena text rank 9 → 7
+- Grok 4.7: LMArena text rank 172 → 173
+- Kimi K3: providers 30 → 29
+- Gemma 4 31B (open): LMArena text rank 77 → 78
 <!-- pulse:end -->
 
 ## How to read it
