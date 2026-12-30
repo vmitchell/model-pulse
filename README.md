@@ -12,39 +12,33 @@ Each day a GitHub Action pulls human-preference rankings (LMArena), a benchmark-
 ## Today
 
 <!-- pulse:start -->
-_Snapshot 2026-12-29 · LMArena published 2026-12-28_
+_Snapshot 2026-12-30 · LMArena published 2026-12-28_
 
 | Model | LMArena text | LMArena WebDev | Epoch ECI | Providers | Uptime 24h | Cheapest output $/M | Precision |
 |---|---|---|---|---|---|---|---|
-| Gemini 4 Argon | #3 (1532) | #25 | 166.6 | 2 | 100% | $20.00 | — |
-| Claude Opus 5.5 | #6 (1510) | #3 | 168.58 | 6 | 100% | $20.00 | — |
-| Claude Fable 5.1 | #5 (1510) | #14 | 166.55 | 3 | 100% | $50.00 | — |
-| Claude Sonnet 5.5 | #38 (1469) | #7 | 166.08 | 5 | 100% | $10.00 | — |
-| GPT-6.1 Sol | #69 (1446) | #13 | 168.3 | 6 | 99.6% | $5.00 | — |
-| GPT-6 Astra | #78 (1443) | #8 | 169.69 | 6 | 100% | $25.00 | — |
-| Muse Wonder | #9 (1505) | #38 | 161.68 | 3 | 95.4% | $20.00 | — |
-| Grok 4.7 | #170 (1401) | #39 | 156.37 | 6 | 100% | $6.00 | — |
-| Kimi K3 | #31 (1475) | #31 | 158.48 | 28 | 99.8% | $7.50 | fp4/fp8/mxfp4/nvfp4 |
-| Gemma 4 31B (open) | #80 (1443) | #140 | — | 21 | 99.2% | $0.10 | fp4/fp8/nvfp4 |
+| Gemini 4 Argon | #3 (1532) | #26 | 166.6 | 2 | 100% | $20.00 | — |
+| Claude Opus 5.5 | #6 (1510) | #4 | 168.58 | 6 | 100% | $20.00 | — |
+| Claude Fable 5.1 | #5 (1510) | #16 | 166.55 | 3 | 100% | $50.00 | — |
+| Claude Sonnet 5.5 | #38 (1469) | #8 | 166.08 | 5 | 100% | $10.00 | — |
+| GPT-6.1 Sol | #69 (1446) | #14 | 168.3 | 6 | 100% | $5.00 | — |
+| GPT-6 Astra | #78 (1443) | #9 | 169.69 | 6 | 100% | $25.00 | — |
+| Muse Wonder | #9 (1505) | #39 | 161.68 | 3 | 93.8% | $20.00 | — |
+| Grok 4.7 | #170 (1401) | #40 | 156.37 | 6 | 99.9% | $6.00 | — |
+| Kimi K3 | #31 (1475) | #32 | 158.48 | 28 | 99% | $7.50 | fp4/fp8/mxfp4/nvfp4 |
+| Gemma 4 31B (open) | #80 (1443) | #141 | — | 21 | 98% | $0.10 | fp4/fp8/nvfp4 |
 
 **Changes since the last snapshot**
 
-- Gemini 4 Argon: Epoch ECI 166.5 → 166.6
-- Claude Opus 5.5: Epoch ECI 168.29 → 168.58
-- Claude Fable 5.1: Epoch ECI 166.26 → 166.55
-- Claude Sonnet 5.5: LMArena text rank 37 → 38
-- Claude Sonnet 5.5: Epoch ECI 165.94 → 166.08
-- GPT-6.1 Sol: LMArena text rank 68 → 69
-- GPT-6.1 Sol: Epoch ECI 168.0 → 168.3
-- GPT-6 Astra: LMArena text rank 77 → 78
-- GPT-6 Astra: Epoch ECI 169.43 → 169.69
-- Muse Wonder: LMArena text rank 7 → 9
-- Muse Wonder: Epoch ECI 161.66 → 161.68
-- Grok 4.7: LMArena text rank 173 → 170
-- Grok 4.7: Epoch ECI 156.2 → 156.37
-- Kimi K3: Epoch ECI 158.36 → 158.48
-- Gemma 4 31B (open): LMArena text rank 78 → 80
-- Gemma 4 31B (open): WebDev rank 138 → 140
+- Gemini 4 Argon: WebDev rank 25 → 26
+- Claude Opus 5.5: WebDev rank 3 → 4
+- Claude Fable 5.1: WebDev rank 14 → 16
+- Claude Sonnet 5.5: WebDev rank 7 → 8
+- GPT-6.1 Sol: WebDev rank 13 → 14
+- GPT-6 Astra: WebDev rank 8 → 9
+- Muse Wonder: WebDev rank 38 → 39
+- Grok 4.7: WebDev rank 39 → 40
+- Kimi K3: WebDev rank 31 → 32
+- Gemma 4 31B (open): WebDev rank 140 → 141
 <!-- pulse:end -->
 
 ## How to read it
